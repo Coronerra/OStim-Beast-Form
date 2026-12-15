@@ -1,0 +1,57 @@
+{
+	"name": "Billyy (Werewolf) Standing 2 5",
+	"modpack": "OBeastFormBillyy",
+	"length": 8.333333,
+	"speeds": [
+		{
+			"animation": "WVL_BWWBStand2_S5"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"climaxing"
+			]
+		},
+		{
+			"intendedSex": "female",
+			"tags": [
+				"standing",
+				"climaxing"
+			],
+			"feetOnGround": true
+		}
+	],
+	"actions": [
+		{
+			"type": "vaginalsex",
+			"actor": 0,
+			"target": 1,
+			"performer": 0
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"cf",
+		"dirty",
+		"rough",
+		"standing",
+		"knotted",
+		"creampie",
+		"movingdick",
+		"abc",
+		"vaginal",
+		"lustful",
+		"packwerewolf",
+		"transition"
+	],
+	"noRandomSelection": true,
+	"destination": "WVLBWWBStand2-4"
+}

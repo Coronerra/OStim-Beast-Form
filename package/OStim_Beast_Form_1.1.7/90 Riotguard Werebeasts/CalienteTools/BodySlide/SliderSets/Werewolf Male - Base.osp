@@ -1,0 +1,427 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Werewolf Male - Base">
+        <DataFolder>Werewolf Male - Base</DataFolder>
+        <SourceFile>Werewolf Male - Base.nif</SourceFile>
+        <OutputPath>meshes\actors\werewolfbeast\character assets</OutputPath>
+        <OutputFile GenWeights="true" PreventMorphFile="false">MaleBodyWerewolf</OutputFile>
+        <Shape target="Collision Anus">Collision Anus</Shape>
+        <Shape target="Collision Body">Collision Body</Shape>
+        <Shape target="Collision Ground">Collision Ground</Shape>
+        <Shape target="Collision Hands">Collision Hands</Shape>
+        <Shape target="Collision Tongue">Collision Tongue</Shape>
+        <Shape target="Male Dark Skin">Male Dark Skin</Shape>
+        <Shape target="Male Light Skin">Male Light Skin</Shape>
+        <Shape target="3BA_Anus">3BA_Anus</Shape>
+        <Shape target="3BA_AnusRim">3BA_AnusRim</Shape>
+        <Slider name="BodyBuilder" invert="false" small="0" big="0">
+            <Data name="3BA_AnusBodyBuilder" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusBodyBuilder</Data>
+            <Data name="3BA_AnusRimBodyBuilder" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimBodyBuilder</Data>
+            <Data name="Collision AnusBodyBuilder" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusBodyBuilder</Data>
+            <Data name="Male Light SkinBodyBuilder" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinBodyBuilder</Data>
+            <Data name="Collision BodyBodyBuilder" target="Collision Body" local="true">Werewolf Male - Base.osd\Collision BodyBodyBuilder</Data>
+            <Data name="Collision HandsBodyBuilder" target="Collision Hands" local="true">Werewolf Male - Base.osd\Collision HandsBodyBuilder</Data>
+            <Data name="Male Dark SkinBodyBuilder" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinBodyBuilder</Data>
+        </Slider>
+        <Slider name="AnusGaping" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnusGaping" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnusGaping</Data>
+            <Data name="3BA_AnusRimAnusGaping" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnusGaping</Data>
+            <Data name="Collision AnusAnusGaping" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnusGaping</Data>
+            <Data name="Male Light SkinAnusGaping" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnusGaping</Data>
+            <Data name="Male Dark SkinAnusGaping" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnusGaping</Data>
+        </Slider>
+        <Slider name="BodyNaturalistic" invert="false" small="0" big="0">
+            <Data name="Male Light SkinBodyNaturalistic" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinBodyNaturalistic</Data>
+            <Data name="Collision BodyBodyNaturalistic" target="Collision Body" local="true">Werewolf Male - Base.osd\Collision BodyBodyNaturalistic</Data>
+            <Data name="Male Dark SkinBodyNaturalistic" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinBodyNaturalistic</Data>
+        </Slider>
+        <Slider name="HeadWWX" invert="false" small="0" big="0">
+            <Data name="Collision BodyHeadWWX" target="Collision Body" local="true">Werewolf Male - Base.osd\Collision BodyHeadWWX</Data>
+            <Data name="Male Dark SkinHeadWWX" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinHeadWWX</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="Male Light SkinNippleLength" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinNippleLength</Data>
+            <Data name="Collision BodyNippleLength" target="Collision Body" local="true">Werewolf Male - Base.osd\Collision BodyNippleLength</Data>
+        </Slider>
+        <Slider name="HandsNaturalistic" invert="false" small="0" big="0">
+            <Data name="Male Light SkinHandsNaturalistic" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinHandsNaturalistic</Data>
+            <Data name="Collision BodyHandsNaturalistic" target="Collision Body" local="true">Werewolf Male - Base.osd\Collision BodyHandsNaturalistic</Data>
+            <Data name="Collision HandsHandsNaturalistic" target="Collision Hands" local="true">Werewolf Male - Base.osd\Collision HandsHandsNaturalistic</Data>
+            <Data name="Male Dark SkinHandsNaturalistic" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinHandsNaturalistic</Data>
+        </Slider>
+        <Slider name="FeetNaturalistic" invert="false" small="0" big="0">
+            <Data name="Male Light SkinFeetNaturalistic" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinFeetNaturalistic</Data>
+            <Data name="Collision BodyFeetNaturalistic" target="Collision Body" local="true">Werewolf Male - Base.osd\Collision BodyFeetNaturalistic</Data>
+        </Slider>
+        <Slider name="FeetBigger" invert="false" small="0" big="0">
+            <Data name="Male Light SkinFeetBigger" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinFeetBigger</Data>
+            <Data name="Collision BodyFeetBigger" target="Collision Body" local="true">Werewolf Male - Base.osd\Collision BodyFeetBigger</Data>
+        </Slider>
+        <Slider name="AnusPuffy" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnusPuffy" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnusPuffy</Data>
+            <Data name="3BA_AnusRimAnusPuffy" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnusPuffy</Data>
+            <Data name="Male Light SkinAnusPuffy" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnusPuffy</Data>
+            <Data name="Collision BodyAnusPuffy" target="Collision Body" local="true">Werewolf Male - Base.osd\Collision BodyAnusPuffy</Data>
+            <Data name="Male Dark SkinAnusPuffy" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnusPuffy</Data>
+        </Slider>
+        <Slider name="HandsClawsLong" invert="false" small="0" big="0">
+            <Data name="Male Light SkinHandsClawsLong" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinHandsClawsLong</Data>
+            <Data name="Collision HandsHandsClawsLong" target="Collision Hands" local="true">Werewolf Male - Base.osd\Collision HandsHandsClawsLong</Data>
+        </Slider>
+        <Slider name="Anatomica Gape" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Gape" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnatomica Gape</Data>
+            <Data name="3BA_AnusRimAnatomica Gape" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnatomica Gape</Data>
+            <Data name="Male Light SkinAnatomica Gape" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Gape</Data>
+            <Data name="Male Dark SkinAnatomica Gape" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Gape</Data>
+            <Data name="Collision AnusAnatomica Gape" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnatomica Gape</Data>
+        </Slider>
+        <Slider name="Anatomica Swell" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Swell" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnatomica Swell</Data>
+            <Data name="3BA_AnusRimAnatomica Swell" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnatomica Swell</Data>
+            <Data name="Male Light SkinAnatomica Swell" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Swell</Data>
+            <Data name="Collision AnusAnatomica Swell" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnatomica Swell</Data>
+        </Slider>
+        <Slider name="Anatomica Ring" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Ring" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnatomica Ring</Data>
+            <Data name="3BA_AnusRimAnatomica Ring" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnatomica Ring</Data>
+            <Data name="Male Light SkinAnatomica Ring" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Ring</Data>
+            <Data name="Collision AnusAnatomica Ring" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnatomica Ring</Data>
+        </Slider>
+        <Slider name="Anatomica Wink" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Wink" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnatomica Wink</Data>
+            <Data name="3BA_AnusRimAnatomica Wink" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnatomica Wink</Data>
+            <Data name="Male Light SkinAnatomica Wink" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Wink</Data>
+            <Data name="Male Dark SkinAnatomica Wink" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Wink</Data>
+            <Data name="Collision AnusAnatomica Wink" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnatomica Wink</Data>
+        </Slider>
+        <Slider name="Anatomica Rosebud" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Rosebud" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnatomica Rosebud</Data>
+            <Data name="3BA_AnusRimAnatomica Rosebud" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnatomica Rosebud</Data>
+            <Data name="Male Light SkinAnatomica Rosebud" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Rosebud</Data>
+            <Data name="Male Dark SkinAnatomica Rosebud" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Rosebud</Data>
+            <Data name="Collision AnusAnatomica Rosebud" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnatomica Rosebud</Data>
+        </Slider>
+        <Slider name="Anatomica Pucker" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Pucker" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnatomica Pucker</Data>
+            <Data name="3BA_AnusRimAnatomica Pucker" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnatomica Pucker</Data>
+            <Data name="Male Light SkinAnatomica Pucker" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Pucker</Data>
+            <Data name="Male Dark SkinAnatomica Pucker" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Pucker</Data>
+            <Data name="Collision AnusAnatomica Pucker" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnatomica Pucker</Data>
+        </Slider>
+        <Slider name="Anatomica Lips" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Lips" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnatomica Lips</Data>
+            <Data name="3BA_AnusRimAnatomica Lips" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnatomica Lips</Data>
+            <Data name="Male Light SkinAnatomica Lips" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Lips</Data>
+            <Data name="Male Dark SkinAnatomica Lips" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Lips</Data>
+            <Data name="Collision AnusAnatomica Lips" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnatomica Lips</Data>
+        </Slider>
+        <Slider name="Anatomica Donut" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Donut" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnatomica Donut</Data>
+            <Data name="3BA_AnusRimAnatomica Donut" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnatomica Donut</Data>
+            <Data name="Male Light SkinAnatomica Donut" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Donut</Data>
+            <Data name="Collision AnusAnatomica Donut" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnatomica Donut</Data>
+        </Slider>
+        <Slider name="Anatomica Pout" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Pout" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnatomica Pout</Data>
+            <Data name="3BA_AnusRimAnatomica Pout" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnatomica Pout</Data>
+            <Data name="Male Light SkinAnatomica Pout" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Pout</Data>
+            <Data name="Male Dark SkinAnatomica Pout" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Pout</Data>
+            <Data name="Collision AnusAnatomica Pout" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnatomica Pout</Data>
+        </Slider>
+        <Slider name="Anatomica Canal" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Canal" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnatomica Canal</Data>
+            <Data name="3BA_AnusRimAnatomica Canal" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnatomica Canal</Data>
+            <Data name="Collision AnusAnatomica Canal" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnatomica Canal</Data>
+        </Slider>
+        <Slider name="AnalLoose_v2" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnalLoose_v2" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnalLoose_v2</Data>
+            <Data name="3BA_AnusRimAnalLoose_v2" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnalLoose_v2</Data>
+            <Data name="Male Light SkinAnalLoose_v2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnalLoose_v2</Data>
+            <Data name="Male Dark SkinAnalLoose_v2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnalLoose_v2</Data>
+            <Data name="Collision AnusAnalLoose_v2" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnalLoose_v2</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnalPosition_v2" target="3BA_Anus" local="true">Werewolf Male - Base.osd\3BA_AnusAnalPosition_v2</Data>
+            <Data name="3BA_AnusRimAnalPosition_v2" target="3BA_AnusRim" local="true">Werewolf Male - Base.osd\3BA_AnusRimAnalPosition_v2</Data>
+            <Data name="Male Light SkinAnalPosition_v2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnalPosition_v2</Data>
+            <Data name="Male Dark SkinAnalPosition_v2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnalPosition_v2</Data>
+            <Data name="Collision AnusAnalPosition_v2" target="Collision Anus" local="true">Werewolf Male - Base.osd\Collision AnusAnalPosition_v2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Seg 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Seg 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Seg 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Seg 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Seg 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Seg 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Seg 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Seg 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 3" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Seg 3" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Seg 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 4" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Seg 4" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Seg 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 5" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Seg 5" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Seg 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 6" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Seg 6" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Seg 6</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Seg 6" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Seg 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Seg 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Seg 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Seg 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Seg 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Seg 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Seg 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Seg 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Seg 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Seg 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Seg 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Head 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Head 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Head 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Head 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Head 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Head 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Head 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Head 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 3" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Head 3" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Head 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 4" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Head 4" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Head 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 5" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Head 5" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Head 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 6" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Head 6" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Head 6</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Head 6" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Head 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Head 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Head 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Head 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Head 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Head 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Head 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Head 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Head 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Head 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Head 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Flare 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Flare 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Flare 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Flare 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Flare 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Flare 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Flare 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Flare 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 3" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Flare 3" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Flare 3</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Flare 3" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Flare 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 4" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Flare 4" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Flare 4</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Flare 4" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Flare 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 5" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Flare 5" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Flare 5</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Flare 5" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Flare 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 6" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Flare 6" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Flare 6</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Flare 6" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Flare 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Flare 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Flare 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Flare 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Flare 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Flare 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Flare 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Flare 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Flare 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Flare 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Flare 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Knot" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Knot" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Knot</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Ridge 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Ridge 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Ridge 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Ridge 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Ridge 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Ridge 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Ridge 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Ridge 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 3" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Ridge 3" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Ridge 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 4" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Ridge 4" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Ridge 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 5" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Ridge 5" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Ridge 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 6" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Ridge 6" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Ridge 6</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Ridge 6" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Ridge 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Ridge 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Ridge 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Ridge 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Ridge 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Ridge 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Ridge 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Ridge 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Ridge 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Ridge 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Ridge 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Bead 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Bead 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Bead 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Bead 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Bead 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Bead 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Bead 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Bead 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 3" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Bead 3" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Bead 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 4" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Bead 4" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Bead 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 5" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Bead 5" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Bead 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 6" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Bead 6" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Bead 6</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Bead 6" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Bead 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Bead 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Bead 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Bead 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Bead 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Bead 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Bead 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Bead 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Bead 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Bead 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Bead 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Big 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Big 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Big 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Big 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 3" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big 3" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 4" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big 4" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 5" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big 5" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 6" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big 6" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big 6</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Big 6" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Big 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Big 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Big 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Big 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Big 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Big 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Big 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Big 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Big 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Big 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Big 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big Head 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big Head 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Big Head 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Big Head 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big Head 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big Head 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Big Head 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Big Head 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 3" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big Head 3" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big Head 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 4" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big Head 4" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big Head 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 5" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big Head 5" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big Head 5</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Big Head 5" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Big Head 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 6" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Big Head 6" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Big Head 6</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Big Head 6" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Big Head 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Big Head 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Big Head 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Big Head 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Big Head 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Big Head 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Big Head 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Big Head 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Big Head 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Big Head 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Big Head 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Hook 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Hook 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Hook 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Hook 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Hook 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Hook 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Hook 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Hook 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 3" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Hook 3" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Hook 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 4" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Hook 4" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Hook 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 5" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Hook 5" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Hook 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 6" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Hook 6" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Hook 6</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Hook 6" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Hook 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Hook 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Hook 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Hook 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Hook 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Hook 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Hook 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Hook 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Hook 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Hook 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Hook 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Knot 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Knot 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Knot 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Tentacle 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Tentacle 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Tentacle 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Tentacle 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Tentacle 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Tentacle 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Tentacle 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Tentacle 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 3" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Tentacle 3" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Tentacle 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 4" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Tentacle 4" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Tentacle 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 5" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Tentacle 5" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Tentacle 5</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Tentacle 5" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Tentacle 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 6" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Tentacle 6" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Tentacle 6</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Tentacle 6" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Tentacle 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Tentacle 1" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Tentacle 1" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Tentacle 1</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Tentacle 1" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Tentacle 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Tentacle 2" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Deep Tentacle 2" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Deep Tentacle 2</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Deep Tentacle 2" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Deep Tentacle 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Belly" invert="false" small="0" big="0">
+            <Data name="Male Light SkinAnatomica Bulge Belly" target="Male Light Skin" local="true">Werewolf Male - Base.osd\Male Light SkinAnatomica Bulge Belly</Data>
+            <Data name="Male Dark SkinAnatomica Bulge Belly" target="Male Dark Skin" local="true">Werewolf Male - Base.osd\Male Dark SkinAnatomica Bulge Belly</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

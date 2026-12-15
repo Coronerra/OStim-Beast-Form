@@ -1,0 +1,10 @@
+{
+  "string": {
+    "plugin": "BeastFormWerebearBFAHeads.esp"
+  },
+  "int": {
+    "face": 2048,
+    "eyes": 2050,
+    "mouth": 2049
+  }
+}

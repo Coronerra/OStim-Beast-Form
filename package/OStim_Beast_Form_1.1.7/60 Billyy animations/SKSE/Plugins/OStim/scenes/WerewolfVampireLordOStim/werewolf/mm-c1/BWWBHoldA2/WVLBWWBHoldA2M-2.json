@@ -1,0 +1,66 @@
+{
+	"name": "Billyy (Werewolf) Holding Anal 3 (male partner) 2",
+	"modpack": "OBeastFormBillyy",
+	"length": 6,
+	"navigations": [
+		{
+			"destination": "WVLBWWBHoldA2M-3",
+			"description": "Next",
+			"icon": "OStim/symbols/next"
+		},
+		{
+			"destination": "WVLWWMWerewolfHubMMC1",
+			"description": "Return",
+			"icon": "OStim/symbols/return"
+		}
+	],
+	"speeds": [
+		{
+			"animation": "WVL_BWWBHoldA2_S2"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			]
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"standing"
+			],
+			"feetOnGround": true
+		}
+	],
+	"actions": [
+		{
+			"type": "analsex",
+			"actor": 0,
+			"target": 1,
+			"performer": 0
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"dirty",
+		"rough",
+		"standing",
+		"holding",
+		"kissing",
+		"knotted",
+		"analcreampie",
+		"movingdick",
+		"abc",
+		"anal",
+		"lustful",
+		"gay",
+		"mm",
+		"malepartner",
+		"packwerewolfmalepartner"
+	]
+}

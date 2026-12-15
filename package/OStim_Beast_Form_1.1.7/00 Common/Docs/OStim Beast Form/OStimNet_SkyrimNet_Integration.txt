@@ -1,0 +1,33 @@
+OStim Beast Form 1.1.7 - SkyrimNet / OStimNet notes
+===================================================
+
+How OStimNet picks scenes (OStimNet + OStim Standalone)
+- StartNewSex, position changes and advancement search ALL installed scenes by
+  actor types, scene tags (intent / position) and sexual actions. They do not walk
+  hub menus: hubs and idle scenes matter only for the player's own OStim menu, and
+  noRandomSelection pages and idle scenes are never picked.
+- Actor order: OStim sorts penis-havers first, then fills actor slots in order. A
+  male werewolf / Vampire Lord player with a woman fills the beast slot first, so
+  every werewolf / Vampire Lord scene that fits can be picked.
+- Partners: OStimNet's "Nearby actors humanoid only" keeps only ActorTypeNPC races.
+  The beast races lack it, so a beast-form player is never listed as a partner on
+  its own. Keep that option ON (turning it off adds animals).
+
+What Beast Form adds
+1. SKSE/Plugins/OStimNet/animationsDescriptions/zz OStim Beast Form Merged SkyrimNet.json:
+   descriptions for Beast Form's own start and hub scenes. The optional Billyy page
+   brings descriptions for its scenes.
+2. SkyrimNet bundle coronerra.beastform_ostimnet (prompt only, nsfw):
+   0510_beastform_ostimnet_partner.prompt. Renders only when TT_OStimNet.esp is
+   loaded, the player is a werewolf, werebear or Vampire Lord, the speaking NPC is
+   within 2000 units, neither is in a scene and StartNewSex is available. It tells
+   the NPC the player may still be picked as a partner (the NPC decides by its own
+   personality; refusal is fine). 1.1.5: when SkyrimNet says the NPC does not know
+   who the beast is, the note does not give the player's name away.
+3. SkyrimNet bundle coronerra.beastaware: the beast's size, arousal and climaxes in
+   beast form. SkyrimNet 1.4 itself describes beast forms and hides who the beast
+   is from NPCs who did not see the change; Beast Aware only adds what SkyrimNet
+   does not know.
+
+No OStimNet or SkyrimNet file, action, decorator or setting is overridden, and no
+OStimNetMetaData.json is shipped.

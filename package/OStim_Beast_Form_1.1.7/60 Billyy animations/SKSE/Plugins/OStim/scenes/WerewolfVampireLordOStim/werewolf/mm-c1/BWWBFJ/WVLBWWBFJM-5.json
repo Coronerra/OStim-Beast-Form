@@ -1,0 +1,63 @@
+{
+	"name": "Billyy (Werewolf) Footjob (male partner) 5",
+	"modpack": "OBeastFormBillyy",
+	"length": 8.333333,
+	"speeds": [
+		{
+			"animation": "WVL_BWWBFJ_S5"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"climaxing"
+			]
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"lyingback",
+				"spreadlegs",
+				"climaxing"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions": [
+		{
+			"type": "footjob",
+			"actor": 1,
+			"target": 0,
+			"performer": 1
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"dirty",
+		"loving",
+		"missionary",
+		"laying",
+		"kissing",
+		"footjob",
+		"cumonbody",
+		"aircum",
+		"movingdick",
+		"abc",
+		"romantic",
+		"anal",
+		"gay",
+		"mm",
+		"malepartner",
+		"packwerewolfmalepartner",
+		"transition"
+	],
+	"noRandomSelection": true,
+	"destination": "WVLBWWBFJM-4"
+}

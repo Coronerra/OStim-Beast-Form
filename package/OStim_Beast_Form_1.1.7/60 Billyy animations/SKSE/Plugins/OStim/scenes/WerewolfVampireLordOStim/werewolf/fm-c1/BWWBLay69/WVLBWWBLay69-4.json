@@ -1,0 +1,77 @@
+{
+	"name": "Billyy (Werewolf) Laying 69 4",
+	"modpack": "OBeastFormBillyy",
+	"length": 6,
+	"navigations": [
+		{
+			"destination": "WVLBWWBLay69-5",
+			"description": "Next(climax)",
+			"icon": "OStim/symbols/climax"
+		},
+		{
+			"destination": "WVLWWWerewolfHubFMC1",
+			"description": "Return",
+			"icon": "OStim/symbols/return"
+		}
+	],
+	"speeds": [
+		{
+			"animation": "WVL_BWWBLay69_S4"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"autoTransitions": {
+				"climax": "WVLBWWBLay69-5"
+			}
+		},
+		{
+			"intendedSex": "female",
+			"tags": [
+				"lyingback"
+			],
+			"feetOnGround": false,
+			"autoTransitions": {
+				"climax": "WVLBWWBLay69-5"
+			}
+		}
+	],
+	"actions": [
+		{
+			"type": "blowjob",
+			"actor": 1,
+			"target": 0,
+			"performer": 1
+		},
+		{
+			"type": "cunnilingus",
+			"actor": 0,
+			"target": 1,
+			"performer": 0
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"cf",
+		"dirty",
+		"laying",
+		"69",
+		"cunnilingus",
+		"handjob",
+		"blowjob",
+		"knotted",
+		"cuminmouth",
+		"movingdick",
+		"abc",
+		"oral",
+		"sixtynine",
+		"packwerewolf"
+	]
+}

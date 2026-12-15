@@ -1,0 +1,94 @@
+{
+  "WVLBVampBDogM-1": {
+    "stg": [
+      {
+        "s": 1
+      }
+    ]
+  },
+  "WVLBVampBDogM-2": {
+    "stg": [
+      {
+        "s": 1
+      }
+    ]
+  },
+  "WVLBVampBDogM-3": {
+    "stg": [
+      {
+        "s": 1
+      }
+    ]
+  },
+  "WVLBVampBDogM-4": {
+    "stg": [
+      {
+        "s": 1
+      }
+    ]
+  },
+  "WVLBVampBDogM-5": {
+    "stg": [
+      {
+        "s": 1,
+        "1": "!",
+        "2": "!"
+      }
+    ]
+  },
+  "WVLBVampBMissM-1": {
+    "stg": [
+      {
+        "s": 1
+      }
+    ]
+  },
+  "WVLBVampBMissM-2": {
+    "stg": [
+      {
+        "s": 1
+      }
+    ]
+  },
+  "WVLBVampBMissM-3": {
+    "stg": [
+      {
+        "s": 1
+      }
+    ]
+  },
+  "WVLBVampBMissM-4": {
+    "stg": [
+      {
+        "s": 1
+      }
+    ]
+  },
+  "WVLBVampBMissM-5": {
+    "stg": [
+      {
+        "s": 1,
+        "1": "!",
+        "2": "!"
+      }
+    ]
+  },
+  "WVLIdleVLMVampireLordMMC1": {
+    "stg": [
+      {
+        "s": 1,
+        "1": "!",
+        "2": "!"
+      }
+    ]
+  },
+  "WVLVLMVampireLordHubMMC1": {
+    "stg": [
+      {
+        "s": 1,
+        "1": "!",
+        "2": "!"
+      }
+    ]
+  }
+}

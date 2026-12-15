@@ -1,0 +1,63 @@
+{
+	"name": "Billyy (Vampire Lord) Missionary (male partner) 2",
+	"modpack": "OBeastFormBillyy",
+	"length": 6,
+	"navigations": [
+		{
+			"destination": "WVLBVampBMissM-3",
+			"description": "Next",
+			"icon": "OStim/symbols/next"
+		},
+		{
+			"destination": "WVLVLMVampireLordHubMMC1",
+			"description": "Return",
+			"icon": "OStim/symbols/return"
+		}
+	],
+	"speeds": [
+		{
+			"animation": "WVL_BVampBMiss_S2"
+		}
+	],
+	"actors": [
+		{
+			"type": "VampireLord",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			]
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"lyingback",
+				"spreadlegs"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions": [
+		{
+			"type": "analsex",
+			"actor": 0,
+			"target": 1,
+			"performer": 0
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"vampirelord",
+		"missionary",
+		"laying",
+		"blowjob",
+		"dirty",
+		"movingdick",
+		"abc",
+		"anal",
+		"gay",
+		"mm",
+		"malepartner",
+		"packvampirelordmalepartner"
+	]
+}

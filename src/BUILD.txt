@@ -1,0 +1,60 @@
+OStim Beast Form 1.1.7 - source
+===============================
+By That Guy (Coronerra). This is the source for the mod's scripts, its
+small patch plugins, its animation skeletons and its installer. The mod
+itself (plugins, meshes, scenes, compiled scripts) is the separate
+OStim_Beast_Form_1.1.7.zip. Beast Form ships no .dll.
+
+CONTENTS
+  Scripts\Source\                  every Papyrus script (.psc) in the mod
+  Scripts\Source\OCum variants\    the two optional OCum script variants
+  fomod\                           the installer (ModuleConfig.xml, info.xml)
+  tools\                           Python 3 tools used to build the patches
+                                   and skeletons (standard library only)
+
+COMPILING THE SCRIPTS
+Compile with Bethesda's Papyrus compiler (Creation Kit) or Caprica, flags
+for Skyrim SE. The header sources (.psc) of these mods are needed on the
+import path and are NOT included (they belong to their authors):
+  Skyrim SE vanilla scripts (Scripts.zip from the Creation Kit), SKSE64,
+  SkyUI SDK (SKI_ConfigBase etc.), PapyrusUtil, powerofthree's Papyrus
+  Extender, OStim Standalone (OThread, OActor, OJSON, ...), OCum,
+  SkyrimNet, RaceMenu (NiOverride, NetImmerse is SKSE).
+Then run tools\pex_scrub.py <folder with .pex> to clear the source path,
+user and machine names that the compiler writes into every .pex.
+
+PATCH PLUGINS (tools\*.py; first argument is the tools folder)
+  make_abc_patch.py   OStim Beast Form - ABC Cocks.esp (ARMA 000833 and
+                      000834 pointed at ABC's MoreNastyCritters meshes)
+  make_herww_patch.py OStim Beast Form - Her Werewolf.esp (Beast Form's
+                      werewolf race with Her Werewolf's female skeleton)
+  esp_clone_power.py  the Call the Blood power (000862/000863), cloned
+                      from the Beast Pairing power (000860/000861)
+  add_arma_race.py    adds a race to an armor addon; 1.1.5 adds the
+                      Dragonborn werebear race (01E17B) to the werewolf
+                      cock addon 000833 in the Growl plugins
+  add_master.py       appends a master to a plugin with no own records
+  arma_female_slider_off.py
+                      turns the female weight slider off on the werewolf
+                      body in OStim Beast Form - Her Werewolf.esp (1.1.7;
+                      Her Werewolf ships only femalebodywerewolf_1.nif)
+  esp_dump.py         plugin reader the others use
+  check_scenes.py     checks that every OStim scene link and animation
+                      event resolves
+
+ANIMATION SKELETONS (meshes\actors\...\character assets\skeleton.hkx)
+The game only animates bones that are in skeleton.hkx; the vanilla
+werewolf and Vampire Lord ones have no cock, knot, ball or tongue bones.
+Beast Form's are the vanilla ones (from Skyrim - Animations.bsa) with the
+bones below appended; each new bone's pose is read from a skeleton.nif:
+Riotguard's / TWO's werewolf skeleton.nif and XPMSSE's Vampire Lord
+skeleton.nif. Steps, with serde-hkx's hkxc:
+  hkxc convert -i <vanilla skeleton.hkx> -o vanilla.xml -v xml
+  python build_skel_hkx.py vanilla.xml <skeleton.nif> out.xml <bones>
+  hkxc convert -i out.xml -o skeleton.hkx -v amd64
+Werewolf bones ("name|parent"):
+"WWTongue Base|NPC Jaw [Jaw]" "WWTongue 2|WWTongue Base" "WWTongue 3|WWTongue 2" "WWTongue 4|WWTongue 3" "WWTongue 5|WWTongue 4" "WWD 1|NPC Pelvis [Pelv]" "WWD 2|WWD 1" "WWD 3|WWD 2" "WWD 4|WWD 3" "WWD 5|WWD 4" "WWD 6|WWD 5" "WWD 7|WWD 6" "WWD 8|WWD 7" "WWD 9|WWD 8" "WWLB 1|WWD 2" "WWRB 1|WWD 2" "WWLK 1|WWD 4" "WWRK 1|WWD 4"
+Vampire Lord bones:
+"NPC EyeBrowRight|NPC EyeBrow" "NPC EyeBrowLeft|NPC EyeBrow" "VLDickBase|NPC Pelvis [Pelv]" "VLDickBalls|VLDickBase" "VLDick01|VLDickBase" "VLDickMouthR|VLDick01" "VLDickMouthR01|VLDickMouthR" "VLDickMouthR02|VLDickMouthR" "VLDickMouthR03|VLDickMouthR" "VLDickMouthR04|VLDickMouthR" "VLDickMouthR05|VLDickMouthR" "VLDickMouthL|VLDick01" "VLDickMouthL01|VLDickMouthL" "VLDickMouthL02|VLDickMouthL" "VLDickMouthL03|VLDickMouthL" "VLDickMouthL04|VLDickMouthL" "VLDickMouthL05|VLDickMouthL" "VLDick02|VLDick01" "VLDick03|VLDick02" "VLDick04|VLDick03" "VLDick05|VLDick04" "VLDick06|VLDick05"
+
+Source code home: https://github.com/Coronerra/OStim-Beast-Form

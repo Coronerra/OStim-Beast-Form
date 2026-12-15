@@ -1,5 +1,6 @@
 {# Beast Aware (That Guy (Coronerra)), OStim Beast Form 1.1 (all cores): sits between 0400_appearance and 0410_equipment. #}
-{% if render_mode == "full" or render_mode == "thoughts" or render_mode == "transform" or render_mode == "dialogue_target" %}
+{# 1.1.5: silent when SkyrimNet 1.4 hides who the beast is from this NPC (beastFormPlayer set). #}
+{% if (render_mode == "full" or render_mode == "thoughts" or render_mode == "transform" or render_mode == "dialogue_target") and not exists("beastFormPlayer") %}
     {% set ba_race = decnpc(actorUUID).race %}
     {% set ba_form = "" %}
     {% if ba_race == "Werewolf" %}
@@ -14,7 +15,7 @@
     {% endif %}
     {% if ba_form != "" %}
         ### Current Form (replaces normal appearance)
-        {{ decnpc(actorUUID).name }} is in {{ ba_form }}. Any human appearance described above is their normal form, not what is seen right now. Being unclothed is natural for this form, and their body is fully exposed. Anyone nearby sees {{ ba_seen }} and reacts to that (fear, awe, desire, or whatever fits them), and would not scold them for lacking clothes the way they would a naked human.
-        {{ decnpc(actorUUID).name }}'s current size, arousal and number of climaxes in this form are given in the most recent beastaware_player_form event; treat those as true right now. A bigger size makes them more imposing and harder to ignore, and a higher arousal shows openly in their body, breathing and focus. Each climax in this form leaves them more sated or more insatiable, whichever fits them, and the people around them notice and respond to it.
+        {{ decnpc(actorUUID).name }} is in {{ ba_form }}. Any human appearance described above is their normal form, not what is seen right now. Being unclothed is natural for this form, and their body is fully exposed, cock or cunt out in the open for anyone to see. Anyone nearby sees {{ ba_seen }} and reacts to that (fear, awe, lust, wanting to fuck them, or whatever fits them), and would not scold them for lacking clothes the way they would a naked human.
+        {{ decnpc(actorUUID).name }}'s current size, arousal and number of times they have cum in this form are given in the most recent beastaware_player_form event; treat those as true right now. A bigger size makes them more imposing and harder to ignore, cock or cunt included, and a higher arousal shows openly: a hard, leaking cock or a swollen, dripping cunt, heavy breathing and a hungry stare. Every time they cum in this form leaves them more sated or hungrier to fuck again, whichever fits them, and the people around them notice and respond to it.
     {% endif %}
 {% endif %}

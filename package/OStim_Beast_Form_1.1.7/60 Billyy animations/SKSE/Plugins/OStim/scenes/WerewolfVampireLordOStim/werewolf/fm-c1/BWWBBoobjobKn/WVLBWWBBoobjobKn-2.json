@@ -1,0 +1,64 @@
+{
+	"name": "Billyy (Werewolf) Boobjob Kneeling 2",
+	"modpack": "OBeastFormBillyy",
+	"length": 6,
+	"navigations": [
+		{
+			"destination": "WVLBWWBBoobjobKn-3",
+			"description": "Next",
+			"icon": "OStim/symbols/next"
+		},
+		{
+			"destination": "WVLWWWerewolfHubFMC1",
+			"description": "Return",
+			"icon": "OStim/symbols/return"
+		}
+	],
+	"speeds": [
+		{
+			"animation": "WVL_BWWBBoobjobKn_S2"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			]
+		},
+		{
+			"intendedSex": "female",
+			"tags": [
+				"kneeling"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions": [
+		{
+			"type": "boobjob",
+			"actor": 1,
+			"target": 0,
+			"performer": 1
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"cf",
+		"dirty",
+		"kneeling",
+		"boobjob",
+		"cuminmouth",
+		"facial",
+		"chestcum",
+		"facecum",
+		"earlyclimax",
+		"movingdick",
+		"abc",
+		"oral",
+		"packwerewolf"
+	]
+}

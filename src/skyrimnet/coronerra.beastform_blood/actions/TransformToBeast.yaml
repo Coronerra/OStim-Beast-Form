@@ -1,0 +1,37 @@
+# OStim Beast Form 1.1.5 (Beast Blood): an NPC who caught beast blood changes into their full beast form.
+# Offered only while MCM > Beast Blood > "They can change at will" is on, to NPCs Beast Form infected who are not changed now.
+# No timer: they stay changed until they choose TransformBack.
+name: TransformToBeast
+description: >-
+  Change into your full beast form: a werewolf, a werebear or a vampire lord, whatever your blood
+  made you. Use it when {{ player.name }} asks you to, or on your own when it truly fits: a fight
+  or a threat, a hunt, a show of what you have become, or a moment of beast desire. Not in a
+  normal, calm conversation unless asked.
+
+questEditorId: OBF_BeastFormQuest
+scriptName: OBF_Main
+executionFunctionName: SNTransformToBeast
+
+# Function SNTransformToBeast(Actor akSpeaker)
+parameterMapping:
+  - type: speaker
+
+eligibilityRules:
+  - conditions:
+      - decoratorName: papyrus_util
+        arguments: ["GetIntValue", "none", "OBF_Blood_FormsLive", 0]
+        comparisonOperator: "=="
+        expectedValue: 1
+      - decoratorName: papyrus_util
+        arguments: ["GetIntValue", "currentActor", "OBF_BeastBlood", 0]
+        comparisonOperator: ">"
+        expectedValue: 0
+      - decoratorName: papyrus_util
+        arguments: ["GetIntValue", "currentActor", "OBF_BeastNow", 0]
+        comparisonOperator: "=="
+        expectedValue: 0
+    logicalOperator: AND
+    required: true
+
+eventString: "{{ actor_name }} changed into full beast form."
+defaultPriority: 4

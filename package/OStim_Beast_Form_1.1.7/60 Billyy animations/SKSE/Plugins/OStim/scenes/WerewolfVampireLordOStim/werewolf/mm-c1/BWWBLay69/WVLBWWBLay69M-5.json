@@ -1,0 +1,62 @@
+{
+	"name": "Billyy (Werewolf) Laying 69 (male partner) 5",
+	"modpack": "OBeastFormBillyy",
+	"length": 8.333333,
+	"speeds": [
+		{
+			"animation": "WVL_BWWBLay69_S5"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"climaxing"
+			]
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"lyingback",
+				"climaxing"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions": [
+		{
+			"type": "blowjob",
+			"actor": 1,
+			"target": 0,
+			"performer": 1
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"dirty",
+		"laying",
+		"69",
+		"handjob",
+		"blowjob",
+		"knotted",
+		"cuminmouth",
+		"movingdick",
+		"abc",
+		"oral",
+		"sixtynine",
+		"anal",
+		"gay",
+		"mm",
+		"malepartner",
+		"packwerewolfmalepartner",
+		"transition"
+	],
+	"noRandomSelection": true,
+	"destination": "WVLBWWBLay69M-4"
+}

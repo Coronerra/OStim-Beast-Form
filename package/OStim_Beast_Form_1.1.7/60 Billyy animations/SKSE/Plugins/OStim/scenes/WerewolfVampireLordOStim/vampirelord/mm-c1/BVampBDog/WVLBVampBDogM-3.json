@@ -1,0 +1,64 @@
+{
+	"name": "Billyy (Vampire Lord) Doggy (male partner) 3",
+	"modpack": "OBeastFormBillyy",
+	"length": 6,
+	"navigations": [
+		{
+			"destination": "WVLBVampBDogM-4",
+			"description": "Next",
+			"icon": "OStim/symbols/next"
+		},
+		{
+			"destination": "WVLVLMVampireLordHubMMC1",
+			"description": "Return",
+			"icon": "OStim/symbols/return"
+		}
+	],
+	"speeds": [
+		{
+			"animation": "WVL_BVampBDog_S3"
+		}
+	],
+	"actors": [
+		{
+			"type": "VampireLord",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			]
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"allfours",
+				"facingaway"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions": [
+		{
+			"type": "analsex",
+			"actor": 0,
+			"target": 1,
+			"performer": 0
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"vampirelord",
+		"rough",
+		"doggy",
+		"doggystyle",
+		"dirty",
+		"movingdick",
+		"abc",
+		"lustful",
+		"anal",
+		"gay",
+		"mm",
+		"malepartner",
+		"packvampirelordmalepartner"
+	]
+}

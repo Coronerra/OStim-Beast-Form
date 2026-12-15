@@ -1,0 +1,66 @@
+{
+	"name": "Billyy (Werewolf) Mating Press (male partner) 4",
+	"modpack": "OBeastFormBillyy",
+	"length": 6,
+	"navigations": [
+		{
+			"destination": "WVLBWWBMissMatingM-5",
+			"description": "Next",
+			"icon": "OStim/symbols/next"
+		},
+		{
+			"destination": "WVLWWMWerewolfHubMMC1",
+			"description": "Return",
+			"icon": "OStim/symbols/return"
+		}
+	],
+	"speeds": [
+		{
+			"animation": "WVL_BWWBMissMating_S4"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			]
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"lyingback",
+				"spreadlegs"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions": [
+		{
+			"type": "analsex",
+			"actor": 0,
+			"target": 1,
+			"performer": 0
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"dirty",
+		"missionary",
+		"mating",
+		"laying",
+		"knotted",
+		"kissing",
+		"movingdick",
+		"abc",
+		"matingpress",
+		"anal",
+		"gay",
+		"mm",
+		"malepartner",
+		"packwerewolfmalepartner"
+	]
+}

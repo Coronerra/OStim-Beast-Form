@@ -1,0 +1,12 @@
+Version V1.0
+
+b -Tn,AVbHumanoidFootIKDisable WVL_BVampBMiss_S1_1 WVL_BVampBMiss_S1_1.hkx
+b -Tn WVL_BVampBMiss_S2_1 WVL_BVampBMiss_S2_1.hkx
+b -Tn WVL_BVampBMiss_S3_1 WVL_BVampBMiss_S3_1.hkx
+b -Tn WVL_BVampBMiss_S4_1 WVL_BVampBMiss_S4_1.hkx
+b -Tn WVL_BVampBMiss_S5_1 WVL_BVampBMiss_S5_1.hkx
+b -Tn,AVbHumanoidFootIKDisable WVL_BVampBDog_S1_1 WVL_BVampBDog_S1_1.hkx
+b -Tn WVL_BVampBDog_S2_1 WVL_BVampBDog_S2_1.hkx
+b -Tn WVL_BVampBDog_S3_1 WVL_BVampBDog_S3_1.hkx
+b -Tn WVL_BVampBDog_S4_1 WVL_BVampBDog_S4_1.hkx
+b -Tn WVL_BVampBDog_S5_1 WVL_BVampBDog_S5_1.hkx

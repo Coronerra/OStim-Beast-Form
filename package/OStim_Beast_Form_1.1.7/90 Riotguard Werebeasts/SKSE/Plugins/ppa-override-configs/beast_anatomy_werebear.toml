@@ -1,0 +1,264 @@
+# 0.2.5 audit: see docs/PPA_audit_0.2.5.md in this mod for every value, its source and status. Hands, Mouth Neck/Spine2 waypoints and BaseOffset are UNVERIFIED (PPA gives no formula).
+# ===========================================================================
+#  Beast Form werebear bodies: PPA override for the Growl / vanilla DLC2 werebear on TWO's werewolf skeleton
+#  DRAFT, NOT TESTED IN GAME. Priority 210 / 220. Written for PPA 0.0.41 (checked key for key against 0.0.40).
+# ===========================================================================
+#  Race: Dragonborn.esm|01E17B (DLC2WerebearBeastRace) ONLY. The werewolf files (beast_anatomy_werewolf.toml and the SOS
+#  variant) list Skyrim.esm|0CDD84 only, so this is the only override that matches the werebear race.
+#  Covers these installed meshes (all share one skeleton, one anus and one opening geometry; checked vertex-for-vertex):
+#    Werebear Male - Base / Base (With Head), Werebear Male - Aroused / Aroused (Headless), Werebear Female - SMP / SMP (With Head).
+#  The cock exists only on the Aroused meshes (shape "penis", identical in the head and headless nifs); the other four have none.
+#  0.2.1 changes: the PENIS block is now measured on the werebear cock (it was the werewolf CF numbers); canal direction re-measured
+#  on the shipped nif; DeepNode added (3BA_Anus / OBF_VaginaCanal carry the deep bone, the outside skin carries none).
+#  0.2.2 changes: MOUTH and HANDS measured on the werebear (see the comments at each section; raw numbers in work/ppa_measure_mouth_hands.txt):
+#    the old Mouth was a copy of the werewolf estimate, and this file had no Hands section.
+#  Measured from the staged werebear nifs (pelvis space = NPC Pelvis [Pelv] local, as the werewolf file):
+#    anus rim centre (displayed, 0.6 outside the surface) and canal direction come from the Anatomica anus placed in the cleft;
+#    vulva entry is the surface point at the crotch, canal direction straight up the body.
+#  Decimal values always carry a decimal point.
+
+[[Override]]
+Name = "Werebear (TWO skeleton): cock, anus, mouth"
+Priority = 210
+Races = ["Dragonborn.esm|01E17B"]
+
+[Override.Predicates]
+HasAllBones = ["NPC LT Anus2", "NPC RT Anus2", "NPC LB Anus2", "NPC RB Anus2"]
+
+[Override.Penis]
+# The werebear cock (shape "penis", 302 verts, in Werewolf Male - Aroused and Aroused (Headless); vertex-identical in both) is skinned to
+# WWD 2-9 (plus 17.0 of weight on NPC Pelvis [Pelv]); the chain runs along local +X (measured direction (1.000, 0.000, 0.000)).
+Bones = ["WWD 2", "WWD 3", "WWD 4", "WWD 5", "WWD 6", "WWD 7", "WWD 8", "WWD 9"]
+LocalForwardAxis = [1.0, 0.0, 0.0]
+# not changed: the shaft starts about 2.0 units behind WWD 2 (the CF cock starts 2.4 units past it); PPA's meaning of BaseOffset was not
+# verified, so it is left at zero.
+BaseOffset = [0.0, 0.0, 0.0]
+# measured 0.2.1 on this mesh in the WWD 9 local frame of the TWO 4.1 skeleton: median radius of the verts within 4 units of WWD 9 = 1.383
+# (the werewolf CanineRedHard measures 1.846 by the same method; 0.2.0 used the AIO CF number 2.1)
+# 0.2.5 audit: PPA says only "Average width of the penis". Value = average slice RADIUS over the whole shaft, measured 0.2.5 = 2.319 (0.2.1 near-tip median 1.383). Unit convention UNVERIFIED in game.
+Girth = 2.32
+# measured: furthest vertex past WWD 9 along +X = 2.688 (CanineRedHard 2.653; 0.2.0 used the AIO CF number 2.2)
+# 0.2.5 audit: re-checked, measured 2.688 stays (already-measured-kept).
+TipExtension = 2.69
+PreserveHavokState = false
+ClipFix = false
+
+[Override.Anus]
+# Anatomica anus (Riotguard) at twice his werewolf size. Opening values are the werewolf ones to start from.
+# WHY PPA OWNS THE OPENINGS (default): PPA 0.0.40 / 0.0.41 and SMP cannot drive the same bones at once. HandleOpeningPhysics is
+# exclusive ("disable it if you want CBPC/SMP to do it"), and Toggle*SMP only disables an actor's SMP physics during
+# contact / insert (a time slice, official default false), it does not share control. So the default XMLs make the anus
+# and vagina bones inert and PPA opens them; Toggle*SMP stays false, as in the AIO werewolf file.
+# If you install "Optional - Dynamic SMP openings" (dynamic bones), try ToggleAnusSMP = true or HandleOpeningPhysics off
+# (not verified in game).
+Scale = 0.5
+ScaleMax = 1.4
+GripStrength = 1.0
+GripClampForward = 1.0
+GripClampBackward = 0.3
+RubIntensity = 1.5
+ToggleAnusSMP = false
+DeepNode = "NPC Anus Deep2"   # 3BA_Anus carries it; werebear_body / body_fur carry none
+
+[Override.Anus.Position]
+Anchor = "NPC Pelvis [Pelv]"
+# measured: displayed rim centre in pelvis space (werewolf file: [0.0, -4.21, -10.29])
+Offset = [-0.04, -4.03, -13.54]
+CollisionCylinderRadius = 2.0
+CollisionCylinderHeightModifier = 1.0
+
+[[Override.Anus.Position.DepthWaypoints]]
+# canal direction (unit) x 6: outward axis of the 3BA_Anus canal in the shipped werebear nif (pelvis space), reversed;
+# 0.2.0 value [0.06, 0.49, 5.98] was taken before the x2 scale and AnusPuffy morph were applied to the canal
+Offset = [0.06, 0.68, 5.96]
+CornerSmoothing = 1.0
+
+[[Override.Anus.Position.DepthWaypoints]]
+Anchor = "NPC Spine1 [Spn1]"
+Offset = [0.0, 4.0, 0.0]
+CornerSmoothing = 1.0
+
+[Override.Mouth.Position]
+# measured 0.2.2 on the werebear head (head-local frame of NPC Head [Head], TWO 4.1 skeleton). Method: entry = centroid of the front-most 1.0 unit of the
+# mouth shape "werebear_mouth" (829 verts; 92 verts there): (-0.26, 20.99, -3.44); the x of -0.26 is vertex sampling, set to 0.0. Waypoint 1 = centroid of the
+# rear-most 1.0 unit (-0.08, 7.86, -6.13) minus the entry = (0.18, -13.13, -2.69) (x again set to 0.0). The three built-in heads (Male Base With Head, Female With
+# Head, Male Aroused) are vertex-identical, and the separate BFA / game head (werebearhead.nif + werebearteeth.nif, used by every headless project) gives the same
+# entry and waypoint to within 0.002 units once its own skin-to-bone offset is applied. So ONE mouth covers all six werebear projects and both sexes.
+# 0.2.1 had the werewolf ESTIMATE here (Offset [0.0, 9.5, -4.5], waypoint [0.0, -8.0, 0.5]). The same method on the shipped werewolf teeth gives
+# entry (-0.21, 20.76, -1.57) and waypoint (0.13, -13.18, -0.29), i.e. the werewolf estimate does not agree with the mesh either; the werewolf files are
+# unchanged in 0.2.2. PPA's exact meaning of this Offset (lips or deeper in the mouth) is not documented: if the tip stops short or runs through,
+# tune it with PPA's debug bones. Waypoints 2 and 3 (Neck, Spine2) are skeleton-relative and were not re-measured.
+Anchor = "NPC Head [Head]"
+Offset = [0.0, 20.99, -3.44]
+
+[[Override.Mouth.Position.DepthWaypoints]]
+Offset = [0.0, -13.13, -2.69]
+CornerSmoothing = 1.0
+
+[[Override.Mouth.Position.DepthWaypoints]]
+Anchor = "NPC Neck [Neck]"
+Offset = [0.0, 1.0, 1.0]
+CornerSmoothing = 0.5
+
+[[Override.Mouth.Position.DepthWaypoints]]
+Anchor = "NPC Spine2 [Spn2]"
+Offset = [0.0, 4.0, 0.0]
+CornerSmoothing = 0.0
+
+# Hands (handjob grip), measured 0.2.2. The werebear body hands are vertex-identical in all six werebear nifs (1735 verts per hand): hand origin to farthest
+# vertex 32.08, max distance from that axis 12.95 (werewolf body hands, same method: 33.92 and 12.88; ratios 0.9458 length, 1.0056 half-width). The werewolf toml's
+# 15.0 / 3.0 / 7.5 were an ESTIMATE (1.5x PPA's human defaults 10.0 / 2.0 / 5.0), so these are that estimate scaled by the measured werebear/werewolf ratio:
+# DetectionRadius and ReleaseDistance (reach) by the length ratio, GripLength (palm width) by the half-width ratio. Left and right hands are identical.
+# Same skeleton, so hand bone origin to NPC Finger20 is 15.21 and to Finger22 25.76 for both bodies. PPA 0.0.41 has no bone names here;
+# the core default Hands.*.GripOffsetAdjustment [0.0, 0.0, -0.5] applies.
+[Override.Hands.Left]
+DetectionRadius = 14.2
+GripLength = 3.0
+ReleaseDistance = 7.1
+
+[Override.Hands.Right]
+DetectionRadius = 14.2
+GripLength = 3.0
+ReleaseDistance = 7.1
+
+# ---------------------------------------------------------------------------
+#  Male werebears: the skeleton is unisex, so a "vaginal" scene on a male lands on (and opens) his anus.
+# ---------------------------------------------------------------------------
+[[Override]]
+Name = "Werebear male: vagina target on the anus"
+Priority = 210
+Races = ["Dragonborn.esm|01E17B"]
+
+[Override.Predicates]
+IsSex = [0]
+HasAllBones = ["NPC LT Anus2", "NPC RT Anus2", "NPC LB Anus2", "NPC RB Anus2"]
+
+[Override.Vagina]
+NodeL = "NPC LT Anus2"
+NodeR = "NPC RT Anus2"
+NodeBack = "NPC LB Anus2"
+NodeTop = "NPC RB Anus2"
+OpeningOffsetL = [-0.8, 0.0, -0.32]
+OpeningOffsetR = [0.8, 0.0, 0.32]
+OpeningOffsetBack = [0.0, 1.0, 0.0]
+OpeningOffsetTop = [0.0, -1.0, 0.0]
+Scale = 0.5
+ScaleMax = 1.4
+GripStrength = 1.0
+GripClampForward = 1.0
+GripClampBackward = 0.3
+RubIntensity = 1.5
+ToggleVaginaSMP = false
+DeepNode = "NPC Anus Deep2"   # this block opens the anus
+
+[Override.Vagina.Position]
+Anchor = "NPC Pelvis [Pelv]"
+Offset = [-0.04, -4.03, -13.54]
+
+[[Override.Vagina.Position.DepthWaypoints]]
+Offset = [0.06, 0.68, 5.96]
+CornerSmoothing = 1.0
+
+[[Override.Vagina.Position.DepthWaypoints]]
+Anchor = "NPC Spine1 [Spn1]"
+Offset = [0.0, 4.0, 0.0]
+CornerSmoothing = 1.0
+
+# ---------------------------------------------------------------------------
+#  Female werebears: both openings. Priority 220 so it wins over the block above.
+# ---------------------------------------------------------------------------
+[[Override]]
+Name = "Werebear female: vagina and anus"
+Priority = 220
+Races = ["Dragonborn.esm|01E17B"]
+
+[Override.Predicates]
+IsSex = [1]
+
+[Override.Vagina]
+NodeL = "NPC L Pussy02"
+NodeR = "NPC R Pussy02"
+NodeBack = "VaginaB1"
+NodeTop = "Clitoral1"
+OpeningOffsetL = [-1.0, 0.0, 0.0]
+OpeningOffsetR = [1.0, 0.0, 0.0]
+OpeningOffsetBack = [0.0, -0.75, 0.25]
+OpeningOffsetTop = [0.0, 0.125, -0.25]
+# the werewolf female values (cock radius 2.1); our lips are larger than TWO's, retune with PPA's debug bones
+Scale = 2.0
+ScaleMax = 4.0
+GripStrength = 6.0
+GripClampForward = 6.0
+GripClampBackward = 6.0
+RubIntensity = 2.5
+ToggleVaginaSMP = false
+DeepNode = "VaginaDeep1"   # OBF_VaginaCanal carries it; werebear_body / body_fur carry none
+
+[Override.Vagina.Position]
+Anchor = "NPC Pelvis [Pelv]"
+# measured: surface point at the crotch (our werebear vulva), pelvis space
+# 0.2.5 audit: labia centroid of the shipped werebear female body (0.00, 4.91, -10.12) (0.2.4: [0.00, 5.17, -10.98]).
+Offset = [0.00, 4.91, -10.12]
+
+[[Override.Vagina.Position.DepthWaypoints]]
+# canal direction (unit) x 6 (the canal runs straight up the body)
+Offset = [0.00, -1.74, 5.74]
+CornerSmoothing = 1.0
+
+[[Override.Vagina.Position.DepthWaypoints]]
+Anchor = "NPC Spine1 [Spn1]"
+Offset = [0.0, 4.0, 0.0]
+CornerSmoothing = 1.0
+
+[Override.Anus]
+NodeLB = "NPC LB Anus2"
+NodeRB = "NPC RB Anus2"
+NodeRT = "NPC RT Anus2"
+NodeLT = "NPC LT Anus2"
+OpeningOffsetLB = [0.0, 1.0, 0.0]
+OpeningOffsetRB = [0.0, -1.0, 0.0]
+OpeningOffsetRT = [0.8, 0.0, 0.32]
+OpeningOffsetLT = [-0.8, 0.0, -0.32]
+# her anus is the same Anatomica anus as the male's (not TWO's 3BA one): male values
+Scale = 0.5
+ScaleMax = 1.4
+GripStrength = 1.0
+GripClampForward = 1.0
+GripClampBackward = 0.3
+RubIntensity = 1.5
+ToggleAnusSMP = false
+DeepNode = "NPC Anus Deep2"   # 3BA_Anus carries it
+
+[Override.Anus.Position]
+Anchor = "NPC Pelvis [Pelv]"
+Offset = [-0.04, -4.03, -13.54]
+CollisionCylinderRadius = 2.0
+CollisionCylinderHeightModifier = 1.0
+
+[[Override.Anus.Position.DepthWaypoints]]
+Offset = [0.06, 0.68, 5.96]
+CornerSmoothing = 1.0
+
+[[Override.Anus.Position.DepthWaypoints]]
+Anchor = "NPC Spine1 [Spn1]"
+Offset = [0.0, 4.0, 0.0]
+CornerSmoothing = 1.0
+
+[Override.Mouth.Position]
+# same measured mouth as the shared block above: the built-in and BFA werebear heads are identical for both sexes (checked vertex-for-vertex)
+Anchor = "NPC Head [Head]"
+Offset = [0.0, 20.99, -3.44]
+
+[[Override.Mouth.Position.DepthWaypoints]]
+Offset = [0.0, -13.13, -2.69]
+CornerSmoothing = 1.0
+
+[[Override.Mouth.Position.DepthWaypoints]]
+Anchor = "NPC Neck [Neck]"
+Offset = [0.0, 1.0, 1.0]
+CornerSmoothing = 0.5
+
+[[Override.Mouth.Position.DepthWaypoints]]
+Anchor = "NPC Spine2 [Spn2]"
+Offset = [0.0, 4.0, 0.0]
+CornerSmoothing = 0.0

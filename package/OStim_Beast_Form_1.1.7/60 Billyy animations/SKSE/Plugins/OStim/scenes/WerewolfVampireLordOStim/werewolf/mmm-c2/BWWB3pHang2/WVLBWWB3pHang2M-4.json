@@ -1,0 +1,96 @@
+{
+	"name": "Billyy (Werewolf) 3p Hanging Spit 2 (male partner) 4",
+	"modpack": "OBeastFormBillyy",
+	"length": 6,
+	"navigations": [
+		{
+			"destination": "WVLBWWB3pHang2M-5",
+			"description": "Next(climax)",
+			"icon": "OStim/symbols/climax"
+		},
+		{
+			"destination": "WVLWWMWerewolfHubMMMC2",
+			"description": "Return",
+			"icon": "OStim/symbols/return"
+		}
+	],
+	"speeds": [
+		{
+			"animation": "WVL_BWWB3pHang2_S4"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"dominant"
+			],
+			"autoTransitions": {
+				"climax": "WVLBWWB3pHang2M-5"
+			}
+		},
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"autoTransitions": {
+				"climax": "WVLBWWB3pHang2M-5"
+			}
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"standing",
+				"submissive"
+			],
+			"feetOnGround": true,
+			"autoTransitions": {
+				"climax": "WVLBWWB3pHang2M-5"
+			}
+		}
+	],
+	"actions": [
+		{
+			"type": "analsex",
+			"actor": 0,
+			"target": 2,
+			"performer": 0
+		},
+		{
+			"type": "blowjob",
+			"actor": 2,
+			"target": 1,
+			"performer": 2
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"threesome",
+		"dirty",
+		"rough",
+		"forced",
+		"spitroast",
+		"hanging",
+		"standing",
+		"blowjob",
+		"knotted",
+		"cuminmouth",
+		"movingdick",
+		"abc",
+		"oral",
+		"aggressive",
+		"anal",
+		"gay",
+		"mm",
+		"malepartner",
+		"packwerewolfmalepartner"
+	]
+}

@@ -1,0 +1,70 @@
+{
+	"name": "Billyy (Werewolf) Hanging 4",
+	"modpack": "OBeastFormBillyy",
+	"length": 6,
+	"navigations": [
+		{
+			"destination": "WVLBWWBHang-5",
+			"description": "Next(climax)",
+			"icon": "OStim/symbols/climax"
+		},
+		{
+			"destination": "WVLWWWerewolfHubFMC1",
+			"description": "Return",
+			"icon": "OStim/symbols/return"
+		}
+	],
+	"speeds": [
+		{
+			"animation": "WVL_BWWBHang_S4"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"autoTransitions": {
+				"climax": "WVLBWWBHang-5"
+			}
+		},
+		{
+			"intendedSex": "female",
+			"tags": [
+				"standing"
+			],
+			"feetOnGround": true,
+			"autoTransitions": {
+				"climax": "WVLBWWBHang-5"
+			}
+		}
+	],
+	"actions": [
+		{
+			"type": "vaginalsex",
+			"actor": 0,
+			"target": 1,
+			"performer": 0
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"cf",
+		"dirty",
+		"rough",
+		"standing",
+		"holding",
+		"hanging",
+		"knotted",
+		"creampie",
+		"movingdick",
+		"abc",
+		"vaginal",
+		"lustful",
+		"packwerewolf"
+	]
+}

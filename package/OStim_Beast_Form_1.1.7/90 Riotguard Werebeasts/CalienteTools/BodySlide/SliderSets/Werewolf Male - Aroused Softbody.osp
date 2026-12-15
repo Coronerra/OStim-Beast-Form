@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <!-- Werewolf Male - Aroused Softbody: TWO Creature Framework CanineRedHard.nif as a plain project (no sliders: no morph data exists for it). Build writes it unchanged. -->
+    <SliderSet name="Werewolf Male - Aroused Softbody">
+        <DataFolder>Werewolf Male - Aroused Softbody</DataFolder>
+        <SourceFile>Werewolf Male - Aroused Softbody.nif</SourceFile>
+        <OutputPath>meshes\actors\werewolfbeast\character assets\coronerra\twosoftbody</OutputPath>
+        <OutputFile GenWeights="false" PreventMorphFile="true">CanineRedHard</OutputFile>
+        <Shape target="WereWolfPenis">WereWolfPenis</Shape>
+        <Shape target="WereWolfSheathErect">WereWolfSheathErect</Shape>
+        <Shape target="Collision Penis">Collision Penis</Shape>
+    </SliderSet>
+</SliderSetInfo>

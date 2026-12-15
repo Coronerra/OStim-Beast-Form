@@ -1,0 +1,79 @@
+{
+	"name": "Billyy (Werewolf) 3p Holding DP 6",
+	"modpack": "OBeastFormBillyy",
+	"length": 8,
+	"speeds": [
+		{
+			"animation": "WVL_BWWB3pHoldDP_S6"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"climaxing"
+			]
+		},
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"climaxing"
+			]
+		},
+		{
+			"intendedSex": "female",
+			"tags": [
+				"standing",
+				"climaxing"
+			],
+			"feetOnGround": true
+		}
+	],
+	"actions": [
+		{
+			"type": "vaginalsex",
+			"actor": 0,
+			"target": 2,
+			"performer": 0
+		},
+		{
+			"type": "analsex",
+			"actor": 1,
+			"target": 2,
+			"performer": 1
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"ccf",
+		"threesome",
+		"dirty",
+		"doublepen",
+		"standing",
+		"holding",
+		"kissing",
+		"rough",
+		"knotted",
+		"creampie",
+		"analcreampie",
+		"movingdick",
+		"abc",
+		"vaginal",
+		"anal",
+		"lustful",
+		"packwerewolf",
+		"transition"
+	],
+	"noRandomSelection": true,
+	"destination": "WVLBWWB3pHoldDP-5"
+}

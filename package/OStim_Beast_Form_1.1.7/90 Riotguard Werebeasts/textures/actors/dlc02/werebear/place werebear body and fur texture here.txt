@@ -1,0 +1,7 @@
+Texture guide (placeholder) - no texture file is shipped in Riotguard Werebeasts.
+Texture set: werebear body and fur (diffuse file WerebearBody)
+Put these files in this folder (Data\textures\actors\dlc02\werebear):
+  slot 0 (diffuse): WerebearBody.dds
+  slot 1 (normal): WerebearBody_n.dds
+Referenced by 12 nif(s) in this pack, for example: OBF Werebear Aroused Male Headless.nif, OBF Werebear Aroused Male.nif, OBF Werebear Female With Head.nif, OBF Werebear Female.nif
+If another mod you use already provides these files, leave this folder as it is; this note only says where they go.

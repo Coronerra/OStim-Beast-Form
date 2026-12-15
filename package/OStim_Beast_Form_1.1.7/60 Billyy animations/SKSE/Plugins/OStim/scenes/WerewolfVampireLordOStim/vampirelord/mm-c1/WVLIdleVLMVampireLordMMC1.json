@@ -1,0 +1,34 @@
+{
+	"name": "Vampire Lord MM",
+	"modpack": "OBeastFormBillyy",
+	"length": 2,
+	"speeds": [
+		{
+			"animation": "WVL_BVampBMiss_S1"
+		}
+	],
+	"actors": [
+		{
+			"type": "VampireLord",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"standing"
+			]
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"standing"
+			]
+		}
+	],
+	"tags": [
+		"idle",
+		"intro",
+		"creature",
+		"vampirelord"
+	]
+}

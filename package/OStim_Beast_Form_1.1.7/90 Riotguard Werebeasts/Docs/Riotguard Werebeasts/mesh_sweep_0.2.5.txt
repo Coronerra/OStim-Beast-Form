@@ -1,0 +1,48 @@
+nifs parsed: 37  skinned BSTriShapes checked: 275  BSDynamicTriShape (head parts, skipped): 8
+vertex flag sets: {'0x7b': 22, '0x5b': 253}
+problems: 0
+shapes with some non-unit-length stored normals (count, verts): 42
+   n/CalienteTools/BodySlide/ShapeData/Werewolf Female - 2 Breasts SMP/Werewolf Female - 2 Breasts SMP.nif :: Breasts Upper   248 of   6307
+   Tools/BodySlide/ShapeData/Werewolf Female - 2 Breasts SMP/Werewolf Female - 2 Breasts SMP.nif :: Collision Breasts Upper     1 of    821
+   /CalienteTools/BodySlide/ShapeData/Werewolf Female - 2 Breasts SMP/Werewolf Female - 2 Breasts SMP.nif :: Female Insides    17 of   1106
+   Tools/BodySlide/ShapeData/Werewolf Female - 2 Breasts Softbody/Werewolf Female - 2 Breasts Softbody.nif :: Breasts Upper   248 of   6307
+   Slide/ShapeData/Werewolf Female - 2 Breasts Softbody/Werewolf Female - 2 Breasts Softbody.nif :: Collision Breasts Upper     1 of    821
+   ools/BodySlide/ShapeData/Werewolf Female - 2 Breasts Softbody/Werewolf Female - 2 Breasts Softbody.nif :: Female Insides    17 of   1106
+   n/CalienteTools/BodySlide/ShapeData/Werewolf Female - 4 Breasts SMP/Werewolf Female - 4 Breasts SMP.nif :: Breasts Upper   248 of   6307
+   Tools/BodySlide/ShapeData/Werewolf Female - 4 Breasts SMP/Werewolf Female - 4 Breasts SMP.nif :: Collision Breasts Upper     1 of    821
+   /CalienteTools/BodySlide/ShapeData/Werewolf Female - 4 Breasts SMP/Werewolf Female - 4 Breasts SMP.nif :: Collision Body     2 of   3121
+   /CalienteTools/BodySlide/ShapeData/Werewolf Female - 4 Breasts SMP/Werewolf Female - 4 Breasts SMP.nif :: Female Insides    17 of   1106
+   on/CalienteTools/BodySlide/ShapeData/Werewolf Female - 4 Breasts SMP/Werewolf Female - 4 Breasts SMP.nif :: Female Light   226 of  27195
+   Tools/BodySlide/ShapeData/Werewolf Female - 4 Breasts Softbody/Werewolf Female - 4 Breasts Softbody.nif :: Breasts Upper   248 of   6307
+   Slide/ShapeData/Werewolf Female - 4 Breasts Softbody/Werewolf Female - 4 Breasts Softbody.nif :: Collision Breasts Upper     1 of    821
+   ools/BodySlide/ShapeData/Werewolf Female - 4 Breasts Softbody/Werewolf Female - 4 Breasts Softbody.nif :: Collision Body     2 of   3121
+   ools/BodySlide/ShapeData/Werewolf Female - 4 Breasts Softbody/Werewolf Female - 4 Breasts Softbody.nif :: Female Insides    17 of   1106
+   eTools/BodySlide/ShapeData/Werewolf Female - 4 Breasts Softbody/Werewolf Female - 4 Breasts Softbody.nif :: Female Light   226 of  27195
+   00 Common/CalienteTools/BodySlide/ShapeData/Werewolf Male - Base/Werewolf Male - Base.nif :: Male Light Skin               430 of  31446
+   00 Common/CalienteTools/BodySlide/ShapeData/Werewolf Male - Base/Werewolf Male - Base.nif :: Collision Body                  7 of   3121
+   00 Common/meshes/actors/werewolfbeast/character assets/FemaleBodyWerewolf_0.nif :: Breasts Upper                           248 of   6307
+   00 Common/meshes/actors/werewolfbeast/character assets/FemaleBodyWerewolf_0.nif :: Collision Breasts Upper                   1 of    821
+   00 Common/meshes/actors/werewolfbeast/character assets/FemaleBodyWerewolf_0.nif :: Collision Body                            2 of   3121
+   00 Common/meshes/actors/werewolfbeast/character assets/FemaleBodyWerewolf_0.nif :: Female Insides                           17 of   1106
+   00 Common/meshes/actors/werewolfbeast/character assets/FemaleBodyWerewolf_0.nif :: Female Light                            226 of  27195
+   00 Common/meshes/actors/werewolfbeast/character assets/FemaleBodyWerewolf_1.nif :: Breasts Upper                           248 of   6307
+   00 Common/meshes/actors/werewolfbeast/character assets/FemaleBodyWerewolf_1.nif :: Collision Breasts Upper                   1 of    821
+   00 Common/meshes/actors/werewolfbeast/character assets/FemaleBodyWerewolf_1.nif :: Collision Body                            2 of   3121
+   00 Common/meshes/actors/werewolfbeast/character assets/FemaleBodyWerewolf_1.nif :: Female Insides                           17 of   1106
+   00 Common/meshes/actors/werewolfbeast/character assets/FemaleBodyWerewolf_1.nif :: Female Light                            226 of  27195
+   00 Common/meshes/actors/werewolfbeast/character assets/MaleBodyWerewolf_0.nif :: Male Light Skin                           430 of  31446
+   00 Common/meshes/actors/werewolfbeast/character assets/MaleBodyWerewolf_0.nif :: Collision Body                              7 of   3121
+   00 Common/meshes/actors/werewolfbeast/character assets/MaleBodyWerewolf_1.nif :: Male Light Skin                           430 of  31446
+   00 Common/meshes/actors/werewolfbeast/character assets/MaleBodyWerewolf_1.nif :: Collision Body                              7 of   3121
+   00 Common/meshes/actors/werewolfbeast/character assets/coronerra/twosoftbody/FemaleBodyWerewolf_0.nif :: Breasts Upper     248 of   6307
+   n/meshes/actors/werewolfbeast/character assets/coronerra/twosoftbody/FemaleBodyWerewolf_0.nif :: Collision Breasts Upper     1 of    821
+   00 Common/meshes/actors/werewolfbeast/character assets/coronerra/twosoftbody/FemaleBodyWerewolf_0.nif :: Collision Body      2 of   3121
+   00 Common/meshes/actors/werewolfbeast/character assets/coronerra/twosoftbody/FemaleBodyWerewolf_0.nif :: Female Insides     17 of   1106
+   00 Common/meshes/actors/werewolfbeast/character assets/coronerra/twosoftbody/FemaleBodyWerewolf_0.nif :: Female Light      226 of  27195
+   00 Common/meshes/actors/werewolfbeast/character assets/coronerra/twosoftbody/FemaleBodyWerewolf_1.nif :: Breasts Upper     248 of   6307
+   n/meshes/actors/werewolfbeast/character assets/coronerra/twosoftbody/FemaleBodyWerewolf_1.nif :: Collision Breasts Upper     1 of    821
+   00 Common/meshes/actors/werewolfbeast/character assets/coronerra/twosoftbody/FemaleBodyWerewolf_1.nif :: Collision Body      2 of   3121
+   00 Common/meshes/actors/werewolfbeast/character assets/coronerra/twosoftbody/FemaleBodyWerewolf_1.nif :: Female Insides     17 of   1106
+   00 Common/meshes/actors/werewolfbeast/character assets/coronerra/twosoftbody/FemaleBodyWerewolf_1.nif :: Female Light      226 of  27195
+unparsed: 1
+   00 Common/meshes/OCum/UrethraNodeBeastAIO.nif :: block 4 | unpack_from requires a buffer of at least 1182296 bytes for unpacking 

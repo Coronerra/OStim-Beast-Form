@@ -1,0 +1,6 @@
+Texture guide (placeholder) - no texture file is shipped in Riotguard Werebeasts.
+Texture set: werewolf and werebear eyes (diffuse file EyeWerewolfBeastBrown)
+Put these files in this folder (Data\textures\cubemaps):
+  slot 4 (environment (cube map)): CatsEye.dds
+Referenced by 7 nif(s) in this pack, for example: OBF Werebear Aroused Male.nif, OBF Werebear Female With Head.nif, OBF Werebear Male With Head.nif, eyesmalewerewolfbeast.nif
+If another mod you use already provides these files, leave this folder as it is; this note only says where they go.

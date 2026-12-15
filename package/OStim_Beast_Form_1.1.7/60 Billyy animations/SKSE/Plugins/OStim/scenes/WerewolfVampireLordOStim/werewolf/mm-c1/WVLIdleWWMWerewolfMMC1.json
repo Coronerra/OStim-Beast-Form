@@ -1,0 +1,34 @@
+{
+	"name": "Werewolf MM",
+	"modpack": "OBeastFormBillyy",
+	"length": 2,
+	"speeds": [
+		{
+			"animation": "WVL_BWWBDog2_S1"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"standing"
+			]
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"standing"
+			]
+		}
+	],
+	"tags": [
+		"idle",
+		"intro",
+		"creature",
+		"werewolf"
+	]
+}

@@ -1,0 +1,48 @@
+<SliderCategories>
+	<Category name="Body" defaultHidden="false">
+		<Slider name="BodyBuilder" displayname="Mighty Beasts BodyBuilder" />
+		<Slider name="BodyHigh" displayname="Mighty Beasts High" />
+		<Slider name="BodyNaturalistic" displayname="Naturalistic" />
+		<Slider name="BodyHighHDT" displayname="HDT Werewolves High" />
+		<Slider name="BodyVeryHighHDT" displayname="HDT Werewolves Buxom Low" />
+		<Slider name="BodyBuxomHDT" displayname="HDT Werewolves Buxom High" />
+	</Category>
+	<Category name="Breasts" defaultHidden="false">
+		<Slider name="Remove Upper Pair" displayname="Remove Upper Pair" />
+		<Slider name="Remove Lower Pair" displayname="Remove Lower Pair" />
+		<Slider name="BreastsLowHDT" displayname="HDT Werewolves Low" />
+	</Category>
+	<Category name="Nipples" defaultHidden="false">
+		<Slider name="NippleLength" displayname="Length" />
+	</Category>
+	<Category name="Feet" defaultHidden="false">
+		<Slider name="FeetNaturalistic" displayname="Naturalistic" />
+		<Slider name="FeetBigger" displayname="Bigger Feet" />
+	</Category>
+	<Category name="Hands" defaultHidden="false">
+		<Slider name="HandsNaturalistic" displayname="Naturalistic" />
+		<Slider name="HandsClawsLong" displayname="Longer Claws" />
+	</Category>
+	<Category name="Vagina and Anal" defaultHidden="false">
+		<Slider name="Innieoutie" displayname="Closed Vagina" />
+		<Slider name="AnusPuffy" displayname="Puffy Anus" />
+		<Slider name="AnusGaping" displayname="Gaping Anus" />
+	</Category>
+	<Category name="Head" defaultHidden="false">
+		<Slider name="HeadAsjure" displayname="Asjure" />
+		<Slider name="HeadHowling" displayname="Howling" />
+		<Slider name="HeadMMG" displayname="MadMansGun" />
+		<Slider name="HeadNaturalistic" displayname="Naturalistic" />
+		<Slider name="HeadWWX" displayname="WhiteWerewolfX" />
+		<Slider name="ManeFlat" displayname="Flat Mane" />
+		<Slider name="MouthClosed" displayname="Closed Mouth" />
+	</Category>
+	<Category name="Teeth" defaultHidden="false">
+		<Slider name="TeethSmallerUpper" displayname="Smaller Upper" />
+		<Slider name="TeethSmallerLower" displayname="Smaller Lower" />
+		<Slider name="TeethBiggerUpper" displayname="Bigger Upper" />
+		<Slider name="TeethBiggerLower" displayname="Bigger Lower" />
+		<Slider name="TeethBiggerUpperAlt" displayname="Bigger Upper Alt" />
+		<Slider name="TeethBiggerLowerAlt" displayname="Bigger Lower Alt" />
+	</Category>
+</SliderCategories>

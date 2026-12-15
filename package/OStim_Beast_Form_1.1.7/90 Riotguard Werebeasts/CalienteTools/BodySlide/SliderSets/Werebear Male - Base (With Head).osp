@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Werebear Male - Base (With Head)">
+        <DataFolder>OBF Werebear Male With Head</DataFolder>
+        <SourceFile>OBF Werebear Male With Head.nif</SourceFile>
+        <OutputPath>meshes\actors\dlc02\werebear\body</OutputPath>
+        <OutputFile GenWeights="false" PreventMorphFile="false">werebear</OutputFile>
+        <Shape target="body_fur">body_fur</Shape>
+        <Shape target="head_fur">head_fur</Shape>
+        <Shape target="werebear_head">werebear_head</Shape>
+        <Shape target="werebear_eyes">werebear_eyes</Shape>
+        <Shape target="werebear_body">werebear_body</Shape>
+        <Shape target="werebear_mouth">werebear_mouth</Shape>
+        <Shape target="3BA_Anus">3BA_Anus</Shape>
+        <Shape target="3BA_AnusRim">3BA_AnusRim</Shape>
+        <Shape target="Collision Anus">Collision Anus</Shape>
+        <Shape target="OBF_TongueHull">OBF_TongueHull</Shape>
+        <Shape target="OBF_GroinHull">OBF_GroinHull</Shape>
+        <Shape target="OBF_BellyHull">OBF_BellyHull</Shape>
+        <Slider name="ButtSize" invert="false" small="0" big="0">
+            <Data name="werebear_bodyButtSize" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyButtSize</Data>
+            <Data name="body_furButtSize" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furButtSize</Data>
+        </Slider>
+        <Slider name="AnusGaping" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnusGaping" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnusGaping</Data>
+            <Data name="3BA_AnusRimAnusGaping" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnusGaping</Data>
+            <Data name="Collision AnusAnusGaping" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnusGaping</Data>
+            <Data name="werebear_bodyAnusGaping" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnusGaping</Data>
+            <Data name="body_furAnusGaping" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnusGaping</Data>
+            <Data name="OBF_GroinHullAnusGaping" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnusGaping</Data>
+        </Slider>
+        <Slider name="Anatomica Gape" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Gape" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnatomica Gape</Data>
+            <Data name="3BA_AnusRimAnatomica Gape" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnatomica Gape</Data>
+            <Data name="Collision AnusAnatomica Gape" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnatomica Gape</Data>
+            <Data name="werebear_bodyAnatomica Gape" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Gape</Data>
+            <Data name="body_furAnatomica Gape" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Gape</Data>
+            <Data name="OBF_GroinHullAnatomica Gape" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Gape</Data>
+        </Slider>
+        <Slider name="Anatomica Swell" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Swell" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnatomica Swell</Data>
+            <Data name="3BA_AnusRimAnatomica Swell" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnatomica Swell</Data>
+            <Data name="Collision AnusAnatomica Swell" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnatomica Swell</Data>
+            <Data name="werebear_bodyAnatomica Swell" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Swell</Data>
+            <Data name="body_furAnatomica Swell" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Swell</Data>
+            <Data name="OBF_GroinHullAnatomica Swell" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Swell</Data>
+        </Slider>
+        <Slider name="Anatomica Ring" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Ring" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnatomica Ring</Data>
+            <Data name="3BA_AnusRimAnatomica Ring" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnatomica Ring</Data>
+            <Data name="Collision AnusAnatomica Ring" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnatomica Ring</Data>
+            <Data name="werebear_bodyAnatomica Ring" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Ring</Data>
+            <Data name="body_furAnatomica Ring" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Ring</Data>
+            <Data name="OBF_GroinHullAnatomica Ring" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Ring</Data>
+        </Slider>
+        <Slider name="Anatomica Wink" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Wink" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnatomica Wink</Data>
+            <Data name="3BA_AnusRimAnatomica Wink" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnatomica Wink</Data>
+            <Data name="Collision AnusAnatomica Wink" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnatomica Wink</Data>
+            <Data name="werebear_bodyAnatomica Wink" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Wink</Data>
+            <Data name="body_furAnatomica Wink" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Wink</Data>
+            <Data name="OBF_GroinHullAnatomica Wink" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Wink</Data>
+        </Slider>
+        <Slider name="Anatomica Rosebud" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Rosebud" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnatomica Rosebud</Data>
+            <Data name="3BA_AnusRimAnatomica Rosebud" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnatomica Rosebud</Data>
+            <Data name="Collision AnusAnatomica Rosebud" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnatomica Rosebud</Data>
+            <Data name="werebear_bodyAnatomica Rosebud" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Rosebud</Data>
+            <Data name="body_furAnatomica Rosebud" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Rosebud</Data>
+            <Data name="OBF_GroinHullAnatomica Rosebud" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Rosebud</Data>
+        </Slider>
+        <Slider name="Anatomica Pucker" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Pucker" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnatomica Pucker</Data>
+            <Data name="3BA_AnusRimAnatomica Pucker" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnatomica Pucker</Data>
+            <Data name="Collision AnusAnatomica Pucker" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnatomica Pucker</Data>
+            <Data name="werebear_bodyAnatomica Pucker" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Pucker</Data>
+            <Data name="body_furAnatomica Pucker" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Pucker</Data>
+            <Data name="OBF_GroinHullAnatomica Pucker" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Pucker</Data>
+        </Slider>
+        <Slider name="Anatomica Lips" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Lips" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnatomica Lips</Data>
+            <Data name="3BA_AnusRimAnatomica Lips" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnatomica Lips</Data>
+            <Data name="Collision AnusAnatomica Lips" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnatomica Lips</Data>
+            <Data name="werebear_bodyAnatomica Lips" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Lips</Data>
+            <Data name="body_furAnatomica Lips" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Lips</Data>
+            <Data name="OBF_GroinHullAnatomica Lips" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Lips</Data>
+        </Slider>
+        <Slider name="Anatomica Donut" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Donut" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnatomica Donut</Data>
+            <Data name="3BA_AnusRimAnatomica Donut" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnatomica Donut</Data>
+            <Data name="Collision AnusAnatomica Donut" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnatomica Donut</Data>
+            <Data name="werebear_bodyAnatomica Donut" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Donut</Data>
+            <Data name="body_furAnatomica Donut" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Donut</Data>
+            <Data name="OBF_GroinHullAnatomica Donut" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Donut</Data>
+        </Slider>
+        <Slider name="Anatomica Pout" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Pout" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnatomica Pout</Data>
+            <Data name="3BA_AnusRimAnatomica Pout" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnatomica Pout</Data>
+            <Data name="Collision AnusAnatomica Pout" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnatomica Pout</Data>
+            <Data name="werebear_bodyAnatomica Pout" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Pout</Data>
+            <Data name="body_furAnatomica Pout" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Pout</Data>
+            <Data name="OBF_GroinHullAnatomica Pout" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Pout</Data>
+        </Slider>
+        <Slider name="Anatomica Canal" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnatomica Canal" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnatomica Canal</Data>
+            <Data name="Collision AnusAnatomica Canal" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnatomica Canal</Data>
+        </Slider>
+        <Slider name="AnalLoose_v2" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnalLoose_v2" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnalLoose_v2</Data>
+            <Data name="3BA_AnusRimAnalLoose_v2" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnalLoose_v2</Data>
+            <Data name="Collision AnusAnalLoose_v2" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnalLoose_v2</Data>
+            <Data name="werebear_bodyAnalLoose_v2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnalLoose_v2</Data>
+            <Data name="body_furAnalLoose_v2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnalLoose_v2</Data>
+            <Data name="OBF_GroinHullAnalLoose_v2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnalLoose_v2</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="3BA_AnusAnalPosition_v2" target="3BA_Anus" local="true">OBF Werebear Male With Head.osd\3BA_AnusAnalPosition_v2</Data>
+            <Data name="3BA_AnusRimAnalPosition_v2" target="3BA_AnusRim" local="true">OBF Werebear Male With Head.osd\3BA_AnusRimAnalPosition_v2</Data>
+            <Data name="Collision AnusAnalPosition_v2" target="Collision Anus" local="true">OBF Werebear Male With Head.osd\Collision AnusAnalPosition_v2</Data>
+            <Data name="werebear_bodyAnalPosition_v2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnalPosition_v2</Data>
+            <Data name="body_furAnalPosition_v2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnalPosition_v2</Data>
+            <Data name="OBF_GroinHullAnalPosition_v2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnalPosition_v2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Seg 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Seg 1</Data>
+            <Data name="body_furAnatomica Bulge Seg 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Seg 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Seg 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Seg 1</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Seg 1" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Seg 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Seg 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Seg 2</Data>
+            <Data name="body_furAnatomica Bulge Seg 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Seg 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Seg 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Seg 2</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Seg 2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Seg 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 3" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Seg 3" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Seg 3</Data>
+            <Data name="body_furAnatomica Bulge Seg 3" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Seg 3</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Seg 3" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Seg 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 4" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Seg 4" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Seg 4</Data>
+            <Data name="body_furAnatomica Bulge Seg 4" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Seg 4</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Seg 4" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Seg 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 5" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Seg 5" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Seg 5</Data>
+            <Data name="body_furAnatomica Bulge Seg 5" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Seg 5</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Seg 5" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Seg 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Seg 6" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Seg 6" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Seg 6</Data>
+            <Data name="body_furAnatomica Bulge Seg 6" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Seg 6</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Seg 6" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Seg 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Seg 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Seg 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Seg 1</Data>
+            <Data name="body_furAnatomica Bulge Deep Seg 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Seg 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Seg 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Seg 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Seg 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Seg 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Seg 2</Data>
+            <Data name="body_furAnatomica Bulge Deep Seg 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Seg 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Seg 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Seg 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Head 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Head 1</Data>
+            <Data name="body_furAnatomica Bulge Head 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Head 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Head 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Head 1</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Head 1" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Head 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Head 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Head 2</Data>
+            <Data name="body_furAnatomica Bulge Head 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Head 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Head 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Head 2</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Head 2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Head 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 3" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Head 3" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Head 3</Data>
+            <Data name="body_furAnatomica Bulge Head 3" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Head 3</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Head 3" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Head 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 4" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Head 4" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Head 4</Data>
+            <Data name="body_furAnatomica Bulge Head 4" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Head 4</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Head 4" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Head 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 5" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Head 5" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Head 5</Data>
+            <Data name="body_furAnatomica Bulge Head 5" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Head 5</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Head 5" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Head 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Head 6" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Head 6" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Head 6</Data>
+            <Data name="body_furAnatomica Bulge Head 6" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Head 6</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Head 6" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Head 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Head 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Head 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Head 1</Data>
+            <Data name="body_furAnatomica Bulge Deep Head 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Head 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Head 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Head 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Head 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Head 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Head 2</Data>
+            <Data name="body_furAnatomica Bulge Deep Head 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Head 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Head 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Head 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Flare 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Flare 1</Data>
+            <Data name="body_furAnatomica Bulge Flare 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Flare 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Flare 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Flare 1</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Flare 1" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Flare 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Flare 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Flare 2</Data>
+            <Data name="body_furAnatomica Bulge Flare 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Flare 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Flare 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Flare 2</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Flare 2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Flare 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 3" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Flare 3" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Flare 3</Data>
+            <Data name="body_furAnatomica Bulge Flare 3" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Flare 3</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Flare 3" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Flare 3</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Flare 3" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Flare 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 4" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Flare 4" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Flare 4</Data>
+            <Data name="body_furAnatomica Bulge Flare 4" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Flare 4</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Flare 4" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Flare 4</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Flare 4" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Flare 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 5" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Flare 5" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Flare 5</Data>
+            <Data name="body_furAnatomica Bulge Flare 5" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Flare 5</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Flare 5" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Flare 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Flare 6" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Flare 6" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Flare 6</Data>
+            <Data name="body_furAnatomica Bulge Flare 6" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Flare 6</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Flare 6" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Flare 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Flare 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Flare 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Flare 1</Data>
+            <Data name="body_furAnatomica Bulge Deep Flare 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Flare 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Flare 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Flare 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Flare 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Flare 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Flare 2</Data>
+            <Data name="body_furAnatomica Bulge Deep Flare 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Flare 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Flare 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Flare 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Knot" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Knot" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Knot</Data>
+            <Data name="body_furAnatomica Bulge Knot" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Knot</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Knot" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Knot</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Knot" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Knot</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Ridge 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Ridge 1</Data>
+            <Data name="body_furAnatomica Bulge Ridge 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Ridge 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Ridge 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Ridge 1</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Ridge 1" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Ridge 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Ridge 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Ridge 2</Data>
+            <Data name="body_furAnatomica Bulge Ridge 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Ridge 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Ridge 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Ridge 2</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Ridge 2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Ridge 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 3" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Ridge 3" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Ridge 3</Data>
+            <Data name="body_furAnatomica Bulge Ridge 3" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Ridge 3</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Ridge 3" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Ridge 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 4" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Ridge 4" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Ridge 4</Data>
+            <Data name="body_furAnatomica Bulge Ridge 4" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Ridge 4</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Ridge 4" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Ridge 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 5" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Ridge 5" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Ridge 5</Data>
+            <Data name="body_furAnatomica Bulge Ridge 5" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Ridge 5</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Ridge 5" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Ridge 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Ridge 6" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Ridge 6" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Ridge 6</Data>
+            <Data name="body_furAnatomica Bulge Ridge 6" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Ridge 6</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Ridge 6" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Ridge 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Ridge 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Ridge 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Ridge 1</Data>
+            <Data name="body_furAnatomica Bulge Deep Ridge 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Ridge 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Ridge 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Ridge 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Ridge 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Ridge 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Ridge 2</Data>
+            <Data name="body_furAnatomica Bulge Deep Ridge 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Ridge 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Ridge 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Ridge 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Bead 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Bead 1</Data>
+            <Data name="body_furAnatomica Bulge Bead 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Bead 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Bead 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Bead 1</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Bead 1" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Bead 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Bead 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Bead 2</Data>
+            <Data name="body_furAnatomica Bulge Bead 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Bead 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Bead 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Bead 2</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Bead 2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Bead 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 3" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Bead 3" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Bead 3</Data>
+            <Data name="body_furAnatomica Bulge Bead 3" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Bead 3</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Bead 3" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Bead 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 4" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Bead 4" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Bead 4</Data>
+            <Data name="body_furAnatomica Bulge Bead 4" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Bead 4</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Bead 4" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Bead 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 5" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Bead 5" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Bead 5</Data>
+            <Data name="body_furAnatomica Bulge Bead 5" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Bead 5</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Bead 5" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Bead 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Bead 6" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Bead 6" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Bead 6</Data>
+            <Data name="body_furAnatomica Bulge Bead 6" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Bead 6</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Bead 6" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Bead 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Bead 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Bead 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Bead 1</Data>
+            <Data name="body_furAnatomica Bulge Deep Bead 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Bead 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Bead 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Bead 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Bead 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Bead 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Bead 2</Data>
+            <Data name="body_furAnatomica Bulge Deep Bead 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Bead 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Bead 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Bead 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big 1</Data>
+            <Data name="body_furAnatomica Bulge Big 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big 1</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Big 1" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Big 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big 2</Data>
+            <Data name="body_furAnatomica Bulge Big 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big 2</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Big 2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Big 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 3" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big 3" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big 3</Data>
+            <Data name="body_furAnatomica Bulge Big 3" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big 3</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big 3" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 4" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big 4" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big 4</Data>
+            <Data name="body_furAnatomica Bulge Big 4" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big 4</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big 4" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 5" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big 5" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big 5</Data>
+            <Data name="body_furAnatomica Bulge Big 5" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big 5</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big 5" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big 6" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big 6" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big 6</Data>
+            <Data name="body_furAnatomica Bulge Big 6" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big 6</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big 6" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Big 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Big 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Big 1</Data>
+            <Data name="body_furAnatomica Bulge Deep Big 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Big 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Big 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Big 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Big 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Big 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Big 2</Data>
+            <Data name="body_furAnatomica Bulge Deep Big 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Big 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Big 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Big 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big Head 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big Head 1</Data>
+            <Data name="body_furAnatomica Bulge Big Head 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big Head 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big Head 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big Head 1</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Big Head 1" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Big Head 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big Head 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big Head 2</Data>
+            <Data name="body_furAnatomica Bulge Big Head 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big Head 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big Head 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big Head 2</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Big Head 2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Big Head 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 3" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big Head 3" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big Head 3</Data>
+            <Data name="body_furAnatomica Bulge Big Head 3" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big Head 3</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big Head 3" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big Head 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 4" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big Head 4" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big Head 4</Data>
+            <Data name="body_furAnatomica Bulge Big Head 4" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big Head 4</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big Head 4" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big Head 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 5" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big Head 5" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big Head 5</Data>
+            <Data name="body_furAnatomica Bulge Big Head 5" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big Head 5</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big Head 5" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big Head 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Big Head 6" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Big Head 6" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Big Head 6</Data>
+            <Data name="body_furAnatomica Bulge Big Head 6" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Big Head 6</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Big Head 6" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Big Head 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Big Head 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Big Head 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Big Head 1</Data>
+            <Data name="body_furAnatomica Bulge Deep Big Head 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Big Head 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Big Head 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Big Head 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Big Head 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Big Head 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Big Head 2</Data>
+            <Data name="body_furAnatomica Bulge Deep Big Head 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Big Head 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Big Head 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Big Head 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Hook 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Hook 1</Data>
+            <Data name="body_furAnatomica Bulge Hook 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Hook 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Hook 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Hook 1</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Hook 1" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Hook 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Hook 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Hook 2</Data>
+            <Data name="body_furAnatomica Bulge Hook 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Hook 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Hook 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Hook 2</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Hook 2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Hook 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 3" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Hook 3" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Hook 3</Data>
+            <Data name="body_furAnatomica Bulge Hook 3" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Hook 3</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Hook 3" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Hook 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 4" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Hook 4" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Hook 4</Data>
+            <Data name="body_furAnatomica Bulge Hook 4" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Hook 4</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Hook 4" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Hook 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 5" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Hook 5" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Hook 5</Data>
+            <Data name="body_furAnatomica Bulge Hook 5" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Hook 5</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Hook 5" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Hook 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Hook 6" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Hook 6" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Hook 6</Data>
+            <Data name="body_furAnatomica Bulge Hook 6" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Hook 6</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Hook 6" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Hook 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Hook 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Hook 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Hook 1</Data>
+            <Data name="body_furAnatomica Bulge Deep Hook 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Hook 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Hook 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Hook 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Hook 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Hook 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Hook 2</Data>
+            <Data name="body_furAnatomica Bulge Deep Hook 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Hook 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Hook 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Hook 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Knot 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Knot 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Knot 2</Data>
+            <Data name="body_furAnatomica Bulge Knot 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Knot 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Knot 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Knot 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Tentacle 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Tentacle 1</Data>
+            <Data name="body_furAnatomica Bulge Tentacle 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Tentacle 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Tentacle 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Tentacle 1</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Tentacle 1" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Tentacle 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Tentacle 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Tentacle 2</Data>
+            <Data name="body_furAnatomica Bulge Tentacle 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Tentacle 2</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Tentacle 2" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Tentacle 2</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Tentacle 2" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Tentacle 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 3" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Tentacle 3" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Tentacle 3</Data>
+            <Data name="body_furAnatomica Bulge Tentacle 3" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Tentacle 3</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Tentacle 3" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Tentacle 3</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 4" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Tentacle 4" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Tentacle 4</Data>
+            <Data name="body_furAnatomica Bulge Tentacle 4" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Tentacle 4</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Tentacle 4" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Tentacle 4</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 5" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Tentacle 5" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Tentacle 5</Data>
+            <Data name="body_furAnatomica Bulge Tentacle 5" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Tentacle 5</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Tentacle 5" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Tentacle 5</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Tentacle 6" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Tentacle 6" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Tentacle 6</Data>
+            <Data name="body_furAnatomica Bulge Tentacle 6" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Tentacle 6</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Tentacle 6" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Tentacle 6</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Tentacle 1" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Tentacle 1" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Tentacle 1</Data>
+            <Data name="body_furAnatomica Bulge Deep Tentacle 1" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Tentacle 1</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Deep Tentacle 1" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Deep Tentacle 1</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Deep Tentacle 2" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Deep Tentacle 2" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Deep Tentacle 2</Data>
+            <Data name="body_furAnatomica Bulge Deep Tentacle 2" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Deep Tentacle 2</Data>
+        </Slider>
+        <Slider name="Anatomica Bulge Belly" invert="false" small="0" big="0">
+            <Data name="werebear_bodyAnatomica Bulge Belly" target="werebear_body" local="true">OBF Werebear Male With Head.osd\werebear_bodyAnatomica Bulge Belly</Data>
+            <Data name="body_furAnatomica Bulge Belly" target="body_fur" local="true">OBF Werebear Male With Head.osd\body_furAnatomica Bulge Belly</Data>
+            <Data name="OBF_BellyHullAnatomica Bulge Belly" target="OBF_BellyHull" local="true">OBF Werebear Male With Head.osd\OBF_BellyHullAnatomica Bulge Belly</Data>
+            <Data name="OBF_GroinHullAnatomica Bulge Belly" target="OBF_GroinHull" local="true">OBF Werebear Male With Head.osd\OBF_GroinHullAnatomica Bulge Belly</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

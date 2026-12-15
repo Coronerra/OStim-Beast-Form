@@ -1,0 +1,29 @@
+{
+    "id": "coronerra.beastform_blood",
+    "type": "bundle",
+    "title": "OStim Beast Form: Beast Blood",
+    "tagline": "NPCs who caught beast blood know what they are and can change into their beast form and back.",
+    "description": "Used by OStim Beast Form 1.1.7 (MCM > Beast Blood). A character bio section tells an NPC who caught lycanthropy or vampirism what they are now and who gave it to them. Actions TransformToBeast and TransformBack: they change into a werewolf, werebear or Vampire Lord and back, when asked or when it truly fits, and stay changed until they change back. Needs PapyrusUtil (already required by the mod).",
+    "author": "That Guy (Coronerra)",
+    "tags": [
+        "werewolf",
+        "werebear",
+        "vampire lord",
+        "immersion"
+    ],
+    "nsfw": false,
+    "version": "1.0.0",
+    "min_skyrimnet_version": "0.28.0",
+    "mods": [
+        {
+            "name": "OStim Beast Form (Growl core)",
+            "file": "OStim_Beast_Form_Merged.esp",
+            "required": false
+        },
+        {
+            "name": "OStim Beast Form (TWO / vanilla core)",
+            "file": "OStim_Beast_Form_TWO.esp",
+            "required": false
+        }
+    ]
+}

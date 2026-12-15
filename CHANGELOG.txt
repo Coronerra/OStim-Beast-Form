@@ -1,175 +1,176 @@
-OStim Beast Form 1.1.1 - FINAL RELEASE
-This is the last release. The author is stepping away and leaving the mod
-with the community: anyone may modify, reupload, fork or build on it, as
-long as the existing permission credits (Billyy, Frosferes and any other
-credited authors) stay in place. Provided as-is, no further support. See the
-notice and permissions at the top of README_OStim_Beast_Form.txt.
-Same plugin names and FormIDs as 1.1.0; saves keep working.
-- OCreatures detection: Beast Form now looks for OCreatures by its base
-  plugin (OCreatures.esp). A plain OCreatures install and OCreatures
-  Reforged are both detected, so the start key, beast timer, cum load,
-  SkyrimNet state note, size menu and combat pause step aside for either.
-  A load order with only the Reforged Menu plugin still counts. No DLL is
-  checked. OCreatures is never required. The custom-bodies option and the
-  bBody=0 ini check stay Reforged-only, because only Reforged has that ini.
-- Final release: NOTICE and PERMISSIONS added. The mod ships no animations
-  and no body meshes, so on its own it adds no sex scenes; you need a
-  werewolf / Vampire Lord OStim animation pack (or community-made scenes).
-- Lirael Atelier's Werewolf and Vampire Lord OStim pack is no longer
-  available. It was never required and is not shipped. The optional Beast
-  couples start poses were written to play her couple animations if you
-  still have the files; without a couple animation pack the buttons will
-  not animate. Download links and "recommended" wording removed.
-- Version strings now say 1.1.1.
+OStim Beast Form 1.1.7
+Same plugin names and records as 1.1.6. No clean save needed.
+- Fix (Her Werewolf): a woman who turned showed only a head. The patch kept
+  Beast Form's female weight slider on, so the game looked for a
+  femalebodywerewolf_0.nif that Her Werewolf does not ship and built no
+  body. OStim Beast Form - Her Werewolf.esp now has the female weight
+  slider off, like Her Werewolf's own plugin (all three versions).
+- Her Werewolf: its body has its own head, so with Beast Form's werewolf
+  head on top a woman had two. On a woman in werewolf form (the player or a
+  changed NPC) Beast Form's werewolf head is now hidden while the Her
+  Werewolf patch is loaded, and shown again when she changes back.
+- Fix: an infected NPC who changed while dressed (Call the Blood or
+  SkyrimNet) showed only a head, because clothes and armor have no beast
+  version. They now take off everything they wear before changing, like the
+  game does for a werewolf player, and put it back on when they change back.
+  If the werewolf body still is not worn after the change (NPCs with their
+  own body or skin), it is put on them as an item and taken off when they
+  change back. The log names what was in the body slot.
+  With the Her Werewolf patch, a woman who changes into a werewolf (not a
+  werebear or Vampire Lord) is reloaded (her 3D is rebuilt) only if Her
+  Werewolf's breast bones are missing after the change. Weapons she had in
+  hand (weapons, staves and spells) go back in hand when she changes back.
+- MCM, Beast Blood: new option "Essential NPCs can catch it" (off by
+  default). Essential NPCs, which most followers and spouses are, were never
+  infected; with it on they can be. For a follower or spouse, also turn off
+  "Protect followers and spouse". Children are still never touched.
+- Fix: an NPC cleared with "Forget all" could never catch it again ("already
+  has it"), because the game's werewolf / vampire faction stayed. Only Beast
+  Form's own record counts now, and Forget all also takes away a faction
+  Beast Form added.
+- SkyrimNet: when someone catches it, a second memory now says what it
+  feels like (a feverish heat and something wild waking in the blood from a
+  werewolf or werebear; a cold chill, a slowing heart and a new thirst from a
+  Vampire Lord), written for a woman or a man.
 
-OStim Beast Form 1.1.0
-Framework release. Beast Form is an enabling framework: it ships no bodies,
-and anyone can make bodies for it. Same plugin names and FormIDs as 1.0.5;
-saves keep working. Going back to 1.0.5 is not supported.
-- Installer: one page for the four setups (Vanilla / TWO / Growl / Growl +
-  TWO), one extras page, an OCum script page that appears only with OCum,
-  and the acknowledgement. OCR start-pose stand-ins now install by
-  themselves when no OCreatures plugin is active. Credits fixed: this mod
-  credits only That Guy (Coronerra).
-- Interop: detects OCreatures Reforged and steps aside for the start key,
-  beast timer, beast cum load, SkyrimNet state, size menu and combat pause,
-  with MCM overrides per duty (Auto / Always ours / Never ours). Other mods
-  can claim a duty with the OBF_Claim ModEvent.
-- Hooks for other authors: ModEvents (OBF_Ready, OBF_SceneStart/End,
-  OBF_TimerPaused/Resumed, OBF_Feed, OBF_SizeChanged, OBF_BodyReport,
-  OBF_StateChanged; in: OBF_Claim, OBF_RequestSize, OBF_RequestStart) and
-  JSON files (kinds, sizes, directions, arousal). New Extension Guide.
-- Safety: every path that picks or adds an actor now runs one child check
-  (vanilla flag, OStim's check, race name) and a last sweep over the final
-  actor list before OStim is asked to start a scene.
-- Icons: 33 icons in Beast Form's own folder, used by its own couples
-  scenes; optional icons at the shared paths the Werewolf and Vampire Lord
-  scene packs point at.
-- Female body: a read-only diagnostic (MCM Body page, log, OBF_BodyReport)
-  that reports whether the beast has a female body and breast / genital
-  bones. Physics contract, reference configuration and BodySlide notes in
-  the docs. "Use Riotguard/custom bodies even with OCR" option (installer
-  and MCM) with the one-line OCR setting it needs.
-- Combat pause (off by default), climax feeds the beast timer (a few
-  minutes per climax, capped), gesture start key (off by default), anatomy
-  size menu (off by default, visual size only).
-- SkyrimNet: Beast Aware adds size, arousal band and climax count to the
-  state note.
-- Animation reminder: one message after installing or updating to run
-  Pandora or Nemesis.
-- MCM: new pages Key, Combat, Feeding, Size, Interop, Body. One MCM script
-  for every setup (the Growl werebear toggle shows only with the Growl
-  core). MCM version 110: SkyUI rebuilds the pages on 1.0.5 saves.
-- OCum script variants (Tull / Liquid Pack, GT Softbody) are now chosen in
-  this installer (same scripts as the 1.0.3 patch).
-- Version strings now say 1.1.0.
+OStim Beast Form 1.1.6
+Same plugin names and records as 1.1.5; no plugin changed. No clean save needed.
+- Rewrote all in-game SkyrimNet scene descriptions to be more explicit and
+  accurate; group scenes now make clear the beasts only focus on the human
+  partner.
+- Bitch in Heat now announces that the sounds and scent draw nearby beasts.
+- Removed stale hub descriptions; the Billyy hubs and start poses that had
+  none now have one.
+- SkyrimNet profile and partner notes reworded to match.
 
-OStim Beast Form 1.0.5
-- Bodies: this mod ships NO body meshes any more. Werewolf and werebear
-  bodies come from a body set installed at the stock vanilla paths
-  (meshes\actors\werewolfbeast\character assets\ and
-  meshes\actors\dlc02\werebear\) with the file names vanilla, Growl and
-  TWO use. A body set must win over Growl, TWO and Monster Lipsync in
-  MO2. Without one, the same paths resolve to TWO / Growl / vanilla, so
-  nothing goes missing.
-- Plugins: the female werewolf body addon and the aroused werewolf cock
-  now point at the stock TWO paths (femalebodywerewolf_1.nif,
-  CreatureFramework\CanineRedHard.nif) in every core. These are the same
-  paths the 1.0.4 "TWO stock female body" choice used. FormIDs unchanged.
-- Installer: the "Female werewolf body" page and the converted softbody
-  body, cock, SMP files and BodySlide set are removed.
-- Aroused werebear: still MoreNastyCritters\werebear\werebearHard.nif
-  (a shared path, not this mod's own); a body set can supply it.
-- Kept from 1.0.4: Up Arrow default hotkey, OCum werewolf load, hubs,
-  SkyrimNet / Beast Aware fixes.
-- Version strings now say 1.0.5.
+OStim Beast Form 1.1.5
+Same plugin names; every record and FormID of 1.1.4 is kept. No clean save needed.
+- Growl werebear: the aroused body never went on, because Growl's bear skin
+  is worn as armor in the same body slot. The bear skin now comes off for
+  the scene and goes back on after it, so the werebear cock shows.
+- MCM, Settings, new section Maintenance: "Reset Beast Form" (after an
+  update or when something is stuck: aroused bodies off, timer running,
+  Heat pack sent home, keys and events set up again; settings and infected
+  NPCs kept) and "Prepare to uninstall" (also changes infected NPCs back,
+  removes the powers, turns endless beast form off). New script OBF_Reset,
+  no new records.
+- Growl setups: real werebears (the Dragonborn werebear race, such as the
+  ones that answer Bitch in Heat) get the T.W.O werewolf cock in scenes, like
+  a Growl werebear. The werewolf cock armor addon also lists the werebear
+  race (Growl core, its TWO patch, the ABC Cocks and Softbody Paths patches;
+  the two Softbody Paths patches now also list Dragonborn.esm as a master).
+- Fix: Bitch in Heat never started. Its hand-off event was sent in a shape
+  its handler does not take, so nothing ran; it now uses the standard one.
+- Installer: the werebear cock SMP page (headed / headless aroused body) is
+  removed. In scenes a Growl werebear keeps its werebear body and gets the
+  T.W.O werewolf cock.
+- Werebear bodies: the headed male and female werebear bodies are now the
+  default (installed at the vanilla werebear paths). The headless bodies,
+  the headless aroused body and the BFA werebear head plugins
+  (BeastFormWerebearBFAHeads.esp and its Growl and Beast Form patches) are
+  removed: the head swap never showed on a Growl werebear, which got the
+  werewolf head and no cock. A Growl werebear now hides the werewolf head,
+  teeth and eyes by hiding the face node (MCM: "Hide the werewolf head on a
+  werebear").
+- Fix: the cock never moved with the animations. Billyy's animations drive
+  the cock, knot, balls and tongue bones, but the game's animation skeleton
+  (skeleton.hkx) for werewolves and Vampire Lords has no such bones, so they
+  stayed stiff unless a creature framework happened to supply one. Beast Form
+  now ships its own werewolf and Vampire Lord skeleton.hkx: the vanilla game
+  skeleton (ragdoll included) with those bones added at the end, placed as in
+  the TWO / Riotguard werewolf skeleton and the XPMSSE Vampire Lord skeleton.
+- New installer page "Werewolf cock": Beast Form's cock, or BakaFactory's
+  ABC cocks (installed separately) through the new patch OStim Beast Form -
+  ABC Cocks.esp (werewolf cock and aroused Vampire Lord body only).
+- Fix: the aroused cock is sometimes equipped but not drawn; Beast Form now
+  checks the 3D after equipping and refreshes it once when needed.
+- Standalone and beast-only: no creature framework, no other creatures. Every
+  reference to other creature frameworks and their files is gone from the
+  plugins, scripts, scenes, installer and docs.
+- Endless beast form (MCM > Settings, off by default): the werewolf /
+  werebear timer never runs out; hold the shout key 1.5 s to change back.
+  New script OBF_Endless, no plugin record or property added.
+- New power Call the Blood (records OBF_BloodCallEffect / OBF_BloodCallPower,
+  0x862 / 0x863 in every core): change someone you infected into their beast
+  form and back without SkyrimNet. Given while anyone infected lives.
+- Infected NPCs can change into their beast form and back through SkyrimNet
+  (new pack coronerra.beastform_blood: TransformToBeast, TransformBack and a
+  character-bio section). NPCs turned by O'Deadly Beasts are taken over.
+- New MCM page, Beast Blood (all off by default): partners can catch
+  lycanthropy or vampirism from a beast (chance per kind, you too if you
+  want, followers and spouse protected, a limit on NPCs), and Bitch in Heat
+  (as O'Deadly did it: during a beast scene in the wilds, 1 to 3 friendly
+  werewolves, werebears or Vampire Lords hear it, come and join one group
+  scene; chance, count, NPC scenes, werebears and "ask me first" in the MCM). New script OBF_Blood; no plugin
+  record or property added. Steps aside when O'Deadly Beasts is installed.
+- Fix: the start key now starts at a start pose or hub (intro scenes) instead
+  of a random stage, which could be a middle or last stage.
+- Fix: the aroused body is never equipped twice in a row (a second equip at
+  scene start replaced the cock mesh and Accurate Penetration lost it).
+- Her Werewolf by Saruzoru support: new installer page "Female werewolf body".
+  Picking Her Werewolf installs OStim Beast Form - Her Werewolf.esp (Beast
+  Form's werewolf race with her female skeleton; her body on the vanilla
+  path) and skips the T.W.O female werewolf meshes. Vanilla, Growl and
+  Growl + TWO setups.
+- Fix: removed the empty Werewolf Hub / Vampire Lord Hub buttons on the
+  start poses (leftovers of the removed Lite poses: nothing opened from them
+  and there was no way back). The Billyy page hubs are the hubs now.
+- Fix: the aroused body (the cock) could be missing. With OStim set to
+  undress when sex starts, an undress later in the scene could take it off;
+  it is now put back after every scene change. A scene whose end was missed
+  no longer makes the next scene skip the swap.
+- Scene icons: Beast Form now ships only its hub icons. OIcon Forge
+  (Nexus mod 201790) draws a pose icon for every scene automatically.
+- New optional installer page: Billyy animations. Billyy's werewolf and
+  Vampire Lord animations as OStim scenes (a werewolf with a woman or a man,
+  up to four werewolves; a Vampire Lord with a woman or a man), opening from Beast Form's own start scenes. Its files use the
+  same names as the Billyy part of Werewolf and Vampire Lord OStim 0.3.3, so
+  with Beast Form below that pack every Billyy animation is in Pandora once.
+- Removed: the Beast couples option and the O'Deadly Beasts option (with
+  ODeadlyBeasts.esp). Install 1.1.5 with Replace in MO2 so their files go.
+- Aroused bodies: the Vampire Lord and Growl werebear armor addons now point at
+  Beast Form's own folder (meshes\BeastForm\vampirelord\vampirelordHard.nif,
+  meshes\BeastForm\werebear\werebearHard_smp.nif). The aroused-body script
+  reads the Vampire Lord path from the plugin on every load, so older saves
+  follow.
+- Beast partner from the key: no longer needs a particular animation plugin;
+  any pack that adds the couple start scenes works.
+- SkyrimNet 1.4: SkyrimNet now hides who a beast is from NPCs who did not see
+  the change. Beast Aware and the OStimNet partner note stay silent for those
+  NPCs, so they no longer give the player's name away.
+- Installer, README and docs rewritten for a public release; plugin
+  descriptions no longer say private.
 
-OStim Beast Form 1.0.4
-- Start-scene hotkey now defaults to Up Arrow on new games (it was
-  unbound). Existing saves keep their stored key. MCM "reset to default"
-  sets Up Arrow; the unmap button still unbinds.
-- Fix: Beast Pie could wait forever if a beast-form partner stayed
-  unloaded in another cell. The hold now gives up after 30 minutes, or
-  after 20 checks (about a minute) with the partner unloaded. Logged.
-- Fix: Beast Aware no longer calls SkyrimNet when SkyrimNet is missing or
-  the feature is off (no more Papyrus errors on every transform). The 30s
-  state refresh only runs while SkyrimNet is present, the mod and "state
-  context" are on, and you are in beast form.
-- Fix: Beast Aware recognises forms by race form and keyword, not
-  English names, and survives a missing race. Werebear (Dragonborn) is
-  detected by form. Growl's human-looking Lycanthrope alternate races are
-  not treated as beast form.
-- Fix: the scene hotkey finds the closest valid NPC in front of you
-  (one cell scan, PapyrusUtil) instead of up to 12 random picks. Child
-  checks unchanged.
-- Fix: the male check in the OStim hook uses the leveled actor base.
-- Version strings (log header, script headers) now say 1.0.4.
-- Werebear (Growl core): documented the two path families (exploration
-  at actors\dlc02\werebear, aroused at MoreNastyCritters\werebear); no
-  werebear assets are shipped. Plugins and FormIDs unchanged.
-- Source layout: canonical scripts under src/, build script instead of
-  committed package trees (see the repo docs).
+OStim Beast Form 1.1.4
+- The start key and gesture key work in Vampire Lord form.
+- Aiming the start key at a beast of your own kind starts a beast couple scene
+  (when couple scenes are installed).
+- Beast Pairing: a lesser power (learned from the MCM) that pairs an adult
+  person with someone in beast form while you watch.
+- Gesture categories step through every fitting scene in order (Random is an
+  MCM option); W A S D can replace the arrow keys; Target reach and Aim cone
+  settings.
 
-OStim Beast Form 1.0.3
-- The converted female werewolf body (stretchable canal) is now
-  buildable in BodySlide: new set "OBF TWO Softbody Female Body"
-  (CalienteTools\BodySlide), built from TWO's own "TWO Female Body"
-  slider data, output to coronerra\twosoftbody. Added to TWO's "TWO
-  Female" group, so TWO presets apply. Ships only this mod's set file,
-  group file and modified reference mesh; TWO's BodySlide files are
-  needed (not included).
-- Installer: "Converted softbody female body" is the default again for
-  TWO and Growl + TWO; "TWO stock female body" stays as a fallback.
-  Vanilla and Growl-only always use the converted body.
-- Plugins, scripts and meshes unchanged from 1.0.2 (same FormIDs).
-- Docs: BodySlide steps per setup; human partners need SMP genital
-  collision (TNG on 3BA SMP / BHUNP / GT Softbody, or SOS + SMP add-on).
+OStim Beast Form 1.1.3
+- Growl werebear support: with Growl you are the werewolf race wearing the
+  werebear skin; Beast Form recognises that, keeps the skin on in scenes, can
+  swap in a werebear head and gives the werebear's aroused body.
+- All-in-one installer: the Riotguard Werebeasts 0.2.6 body pack by Riotguards
+  (optional page, with his permission) with the sealed werebear meshes (crash
+  fix) and the werebear head fix; original werebear cock and balls textures;
+  the OStim Beast Icons pack folded in.
 
-OStim Beast Form 1.0.2
-- Fix for TWO users: BodySlide presets for TWO's female werewolf body
-  were ignored. 1.0 / 1.0.1 pointed the female werewolf body at this
-  mod's converted softbody body for core B (TWO) and the Growl + TWO
-  add-on even without softbody. New installer page for those two
-  setups, "Female werewolf body":
-  * TWO's own female body (BodySlide works), recommended: TWO's body and
-    TWO's own aroused cock, same as "No softbody" in 0.8.x.
-  * Converted softbody female body: this mod's body and cock, same as
-    "Yes, softbody" in 0.8.x and as 1.0 / 1.0.1.
-- Only the body and cock paths in OStim_Beast_Form_TWO.esp (core B) and
-  OStim_Beast_Form_Merged_TWO_Patch.esp change. Same plugin names,
-  FormIDs and records, so saves keep working. Vanilla and Growl-only
-  setups are unchanged.
-- Docs: source link now https://github.com/Coronerra/OStim-Beast-Form,
-  BodySlide notes updated.
+OStim Beast Form 1.1.2
+- A werewolf transformation no longer starts while you are in an OStim scene
+  (reported by Riotguards, who also suggested the fix).
 
-OStim Beast Form 1.0.1
-- Own log file for troubleshooting: Data\SKSE\Plugins\OStimBeastForm.log
-  (MO2: overwrite). Header and startup block every game load (version,
-  core, mods found, race checks, OCR keywords, scene registrations, MCM
-  settings), then beast scenes / beast couple scenes, start-key failures,
-  timer pause / resume, climaxes and loads, Beast Pie, aroused-body
-  swaps, Beast Aware form changes. Lines still go to Papyrus.0.log.
-- MCM: "Write log file" (ON by default). Restarts after 10 game loads,
-  at most 2000 lines per load. PapyrusUtil soft check: without it,
-  nothing is written.
-- Scripts and docs only. Plugins, FormIDs, meshes and textures unchanged.
-  No animation pack is touched.
+OStim Beast Form 1.1.1 / 1.1.0
+- Framework release: one installer for the four setups (Vanilla / TWO / Growl /
+  Growl + TWO), stock vanilla body paths so any body set drops in, hooks for
+  other authors (ModEvents, JSON files, path contracts; see Extension_Guide.txt)
+  and an MCM Interop page.
 
-OStim Beast Form 1.0 (box build, not released)
-- New installer: three cores (A vanilla / B TWO / C Growl), an OCreatures
-  Reforged question, optional Beast couples, optional Growl + TWO add-on.
-- Core A (new): no TWO plugin needed. Same plugin name and FormIDs as the
-  TWO core; its own head-part records (TWO-style heads you copy in).
-- Growl core: werebears (OStim actor properties, MCM "Werebears use
-  werewolf scenes", aroused werebear skin without OCR).
-- No animation pack is edited any more: Lirael role swaps, her menu edits
-  and the OCreatures scene overrides are gone. The OCR stand-in start
-  poses install only when OCreatures Reforged isn't installed.
-- Converted female body and cock for everyone (one plugin per core, no
-  softbody variants). The OCum script moved to the Softbody / Tullius
-  download, the herm patch to its own download.
-- Big loads: werewolves and werebears only (MCM label updated).
-- Hotkey works in werebear form.
-- SkyrimNet: one shared pack for every core, simpler Vampire Lord line,
-  werebear partner note.
-- BFA head morph files ship in this mod's own folders.
+OStim Beast Form 1.0 - 1.0.5
+- First releases: start key in beast form, the beast timer pauses during
+  scenes, climax feeding, combat pause, size menu, Beast Aware for SkyrimNet,
+  OCum big loads, and Beast Form's own start poses, hubs and icons.

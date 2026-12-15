@@ -1,0 +1,58 @@
+{
+	"name": "Billyy (Werewolf) Kneeling Blowjob (male partner) 7",
+	"modpack": "OBeastFormBillyy",
+	"length": 8,
+	"speeds": [
+		{
+			"animation": "WVL_BWWBKneelBJ_S7"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"climaxing"
+			]
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"kneeling",
+				"climaxing"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions": [
+		{
+			"type": "blowjob",
+			"actor": 1,
+			"target": 0,
+			"performer": 1
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"dirty",
+		"kneeling",
+		"blowjob",
+		"cuminmouth",
+		"movingdick",
+		"abc",
+		"oral",
+		"anal",
+		"gay",
+		"mm",
+		"malepartner",
+		"packwerewolfmalepartner",
+		"transition"
+	],
+	"noRandomSelection": true,
+	"destination": "WVLBWWBKneelBJM-6"
+}

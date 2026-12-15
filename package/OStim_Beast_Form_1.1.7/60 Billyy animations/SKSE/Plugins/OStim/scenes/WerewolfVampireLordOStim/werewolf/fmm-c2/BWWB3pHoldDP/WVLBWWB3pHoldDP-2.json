@@ -1,0 +1,81 @@
+{
+	"name": "Billyy (Werewolf) 3p Holding DP 2",
+	"modpack": "OBeastFormBillyy",
+	"length": 6,
+	"navigations": [
+		{
+			"destination": "WVLBWWB3pHoldDP-3",
+			"description": "Next",
+			"icon": "OStim/symbols/next"
+		},
+		{
+			"destination": "WVLWWWerewolfHubFMMC2",
+			"description": "Return",
+			"icon": "OStim/symbols/return"
+		}
+	],
+	"speeds": [
+		{
+			"animation": "WVL_BWWB3pHoldDP_S2"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			]
+		},
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			]
+		},
+		{
+			"intendedSex": "female",
+			"tags": [
+				"standing"
+			],
+			"feetOnGround": true
+		}
+	],
+	"actions": [
+		{
+			"type": "vaginalsex",
+			"actor": 0,
+			"target": 2,
+			"performer": 0
+		},
+		{
+			"type": "analsex",
+			"actor": 1,
+			"target": 2,
+			"performer": 1
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"ccf",
+		"threesome",
+		"dirty",
+		"doublepen",
+		"standing",
+		"holding",
+		"kissing",
+		"rough",
+		"knotted",
+		"creampie",
+		"analcreampie",
+		"movingdick",
+		"abc",
+		"vaginal",
+		"anal",
+		"lustful",
+		"packwerewolf"
+	]
+}

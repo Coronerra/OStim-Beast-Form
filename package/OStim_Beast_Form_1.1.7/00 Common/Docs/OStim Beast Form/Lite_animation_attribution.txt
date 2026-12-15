@@ -1,0 +1,6 @@
+ANIMATION ATTRIBUTION
+Billyy made the werewolf and Vampire Lord animations used by this mod: the
+stage-1 poses behind Beast Form's start scenes (OBF_B_* events, folder
+OBFMerged) and the scenes of the optional Billyy page. Billyy has given
+permission to include and redistribute them in this mod.
+Run Pandora (or Nemesis) again after installing or updating.

@@ -1,0 +1,12 @@
+Version V1.0
+
+b -Tn WVL_BVampBMiss_S1_0 WVL_BVampBMiss_S1_0.hkx
+b -Tn WVL_BVampBMiss_S2_0 WVL_BVampBMiss_S2_0.hkx
+b -Tn WVL_BVampBMiss_S3_0 WVL_BVampBMiss_S3_0.hkx
+b -Tn WVL_BVampBMiss_S4_0 WVL_BVampBMiss_S4_0.hkx
+b -Tn WVL_BVampBMiss_S5_0 WVL_BVampBMiss_S5_0.hkx
+b -Tn WVL_BVampBDog_S1_0 WVL_BVampBDog_S1_0.hkx
+b -Tn WVL_BVampBDog_S2_0 WVL_BVampBDog_S2_0.hkx
+b -Tn WVL_BVampBDog_S3_0 WVL_BVampBDog_S3_0.hkx
+b -Tn WVL_BVampBDog_S4_0 WVL_BVampBDog_S4_0.hkx
+b -Tn WVL_BVampBDog_S5_0 WVL_BVampBDog_S5_0.hkx

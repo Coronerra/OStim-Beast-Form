@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <!-- Writes meshes\actors\werewolfbeast\character assets\coronerra\twosoftbody\FemaleBodyWerewolf. The 4 Breasts and 2 Breasts Softbody projects write the SAME game mesh: build only ONE of them. 4 Breasts = two pairs (upper + middle). 2 Breasts = upper pair only (middle pair flattened). -->
+    <!-- Werewolf Female - 4 Breasts Softbody: our converted softbody female werewolf body (stretchable canal), self-contained ShapeData. Two-breasted rest pose baked in. -->
+    <SliderSet name="Werewolf Female - 4 Breasts Softbody">
+        <DataFolder>Werewolf Female - 4 Breasts Softbody</DataFolder>
+        <SourceFile>Werewolf Female - 4 Breasts Softbody.nif</SourceFile>
+        <OutputPath>meshes\actors\werewolfbeast\character assets\coronerra\twosoftbody</OutputPath>
+        <OutputFile GenWeights="true">FemaleBodyWerewolf</OutputFile>
+        <Shape target="Breasts Upper">Breasts Upper</Shape>
+        <Shape target="Collision Anus">Collision Anus</Shape>
+        <Shape target="Collision Body">Collision Body</Shape>
+        <Shape target="Collision Breasts Upper">Collision Breasts Upper</Shape>
+        <Shape target="Collision Ground">Collision Ground</Shape>
+        <Shape target="Collision Hands">Collision Hands</Shape>
+        <Shape target="Collision Tongue">Collision Tongue</Shape>
+        <Shape target="Collision Vagina">Collision Vagina</Shape>
+        <Shape target="Female Dark">Female Dark</Shape>
+        <Shape target="Female Insides">Female Insides</Shape>
+        <Shape target="Female Light">Female Light</Shape>
+        <Shape target="Collision Vagina Deep">Collision Vagina Deep</Shape>
+        <Slider name="BodyHigh" invert="false" small="0" big="0">
+            <Data name="Collision HandsBodyHigh" target="Collision Hands" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision HandsBodyHigh</Data>
+            <Data name="Breasts UpperBodyHigh" target="Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Breasts UpperBodyHigh</Data>
+            <Data name="Collision Breasts UpperBodyHigh" target="Collision Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision Breasts UpperBodyHigh</Data>
+            <Data name="Collision BodyBodyHigh" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyBodyHigh</Data>
+            <Data name="Female DarkBodyHigh" target="Female Dark" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female DarkBodyHigh</Data>
+            <Data name="Female InsidesBodyHigh" target="Female Insides" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female InsidesBodyHigh</Data>
+            <Data name="Female LightBodyHigh" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightBodyHigh</Data>
+        </Slider>
+        <Slider name="BodyHighHDT" invert="false" small="0" big="0">
+            <Data name="Collision VaginaBodyHighHDT" target="Collision Vagina" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision VaginaBodyHighHDT</Data>
+            <Data name="Collision HandsBodyHighHDT" target="Collision Hands" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision HandsBodyHighHDT</Data>
+            <Data name="Collision AnusBodyHighHDT" target="Collision Anus" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision AnusBodyHighHDT</Data>
+            <Data name="Breasts UpperBodyHighHDT" target="Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Breasts UpperBodyHighHDT</Data>
+            <Data name="Collision Breasts UpperBodyHighHDT" target="Collision Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision Breasts UpperBodyHighHDT</Data>
+            <Data name="Collision BodyBodyHighHDT" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyBodyHighHDT</Data>
+            <Data name="Female DarkBodyHighHDT" target="Female Dark" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female DarkBodyHighHDT</Data>
+            <Data name="Female InsidesBodyHighHDT" target="Female Insides" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female InsidesBodyHighHDT</Data>
+            <Data name="Female LightBodyHighHDT" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightBodyHighHDT</Data>
+        </Slider>
+        <Slider name="BodyVeryHighHDT" invert="false" small="0" big="0">
+            <Data name="Collision VaginaBodyVeryHighHDT" target="Collision Vagina" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision VaginaBodyVeryHighHDT</Data>
+            <Data name="Collision AnusBodyVeryHighHDT" target="Collision Anus" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision AnusBodyVeryHighHDT</Data>
+            <Data name="Breasts UpperBodyVeryHighHDT" target="Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Breasts UpperBodyVeryHighHDT</Data>
+            <Data name="Collision Breasts UpperBodyVeryHighHDT" target="Collision Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision Breasts UpperBodyVeryHighHDT</Data>
+            <Data name="Collision BodyBodyVeryHighHDT" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyBodyVeryHighHDT</Data>
+            <Data name="Female DarkBodyVeryHighHDT" target="Female Dark" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female DarkBodyVeryHighHDT</Data>
+            <Data name="Female InsidesBodyVeryHighHDT" target="Female Insides" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female InsidesBodyVeryHighHDT</Data>
+            <Data name="Female LightBodyVeryHighHDT" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightBodyVeryHighHDT</Data>
+        </Slider>
+        <Slider name="BodyBuxomHDT" invert="false" small="0" big="0">
+            <Data name="Collision VaginaBodyBuxomHDT" target="Collision Vagina" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision VaginaBodyBuxomHDT</Data>
+            <Data name="Collision AnusBodyBuxomHDT" target="Collision Anus" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision AnusBodyBuxomHDT</Data>
+            <Data name="Breasts UpperBodyBuxomHDT" target="Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Breasts UpperBodyBuxomHDT</Data>
+            <Data name="Collision Breasts UpperBodyBuxomHDT" target="Collision Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision Breasts UpperBodyBuxomHDT</Data>
+            <Data name="Collision BodyBodyBuxomHDT" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyBodyBuxomHDT</Data>
+            <Data name="Female DarkBodyBuxomHDT" target="Female Dark" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female DarkBodyBuxomHDT</Data>
+            <Data name="Female InsidesBodyBuxomHDT" target="Female Insides" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female InsidesBodyBuxomHDT</Data>
+            <Data name="Female LightBodyBuxomHDT" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightBodyBuxomHDT</Data>
+        </Slider>
+        <Slider name="BreastsLowHDT" invert="false" small="0" big="0">
+            <Data name="Breasts UpperBreastsLowHDT" target="Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Breasts UpperBreastsLowHDT</Data>
+            <Data name="Collision Breasts UpperBreastsLowHDT" target="Collision Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision Breasts UpperBreastsLowHDT</Data>
+            <Data name="Collision BodyBreastsLowHDT" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyBreastsLowHDT</Data>
+            <Data name="Female DarkBreastsLowHDT" target="Female Dark" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female DarkBreastsLowHDT</Data>
+            <Data name="Female LightBreastsLowHDT" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightBreastsLowHDT</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="Breasts UpperNippleLength" target="Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Breasts UpperNippleLength</Data>
+            <Data name="Collision Breasts UpperNippleLength" target="Collision Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision Breasts UpperNippleLength</Data>
+            <Data name="Collision BodyNippleLength" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyNippleLength</Data>
+            <Data name="Female LightNippleLength" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightNippleLength</Data>
+        </Slider>
+        <Slider name="BodyNaturalistic" invert="false" small="0" big="0">
+            <Data name="Breasts UpperBodyNaturalistic" target="Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Breasts UpperBodyNaturalistic</Data>
+            <Data name="Collision Breasts UpperBodyNaturalistic" target="Collision Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision Breasts UpperBodyNaturalistic</Data>
+            <Data name="Collision BodyBodyNaturalistic" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyBodyNaturalistic</Data>
+            <Data name="Female DarkBodyNaturalistic" target="Female Dark" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female DarkBodyNaturalistic</Data>
+            <Data name="Female LightBodyNaturalistic" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightBodyNaturalistic</Data>
+        </Slider>
+        <Slider name="AnusGaping" invert="false" small="0" big="0">
+            <Data name="Collision AnusAnusGaping" target="Collision Anus" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision AnusAnusGaping</Data>
+            <Data name="Female DarkAnusGaping" target="Female Dark" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female DarkAnusGaping</Data>
+            <Data name="Female InsidesAnusGaping" target="Female Insides" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female InsidesAnusGaping</Data>
+            <Data name="Female LightAnusGaping" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightAnusGaping</Data>
+        </Slider>
+        <Slider name="HandsNaturalistic" invert="false" small="0" big="0">
+            <Data name="Collision HandsHandsNaturalistic" target="Collision Hands" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision HandsHandsNaturalistic</Data>
+            <Data name="Collision BodyHandsNaturalistic" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyHandsNaturalistic</Data>
+            <Data name="Female DarkHandsNaturalistic" target="Female Dark" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female DarkHandsNaturalistic</Data>
+            <Data name="Female LightHandsNaturalistic" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightHandsNaturalistic</Data>
+        </Slider>
+        <Slider name="FeetNaturalistic" invert="false" small="0" big="0">
+            <Data name="Collision BodyFeetNaturalistic" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyFeetNaturalistic</Data>
+            <Data name="Female LightFeetNaturalistic" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightFeetNaturalistic</Data>
+        </Slider>
+        <Slider name="FeetBigger" invert="false" small="0" big="0">
+            <Data name="Collision BodyFeetBigger" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyFeetBigger</Data>
+            <Data name="Female LightFeetBigger" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightFeetBigger</Data>
+        </Slider>
+        <Slider name="AnusPuffy" invert="false" small="0" big="0">
+            <Data name="Collision BodyAnusPuffy" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyAnusPuffy</Data>
+            <Data name="Female DarkAnusPuffy" target="Female Dark" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female DarkAnusPuffy</Data>
+            <Data name="Female InsidesAnusPuffy" target="Female Insides" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female InsidesAnusPuffy</Data>
+            <Data name="Female LightAnusPuffy" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightAnusPuffy</Data>
+        </Slider>
+        <Slider name="HeadWWX" invert="false" small="0" big="0">
+            <Data name="Collision BodyHeadWWX" target="Collision Body" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision BodyHeadWWX</Data>
+            <Data name="Female DarkHeadWWX" target="Female Dark" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female DarkHeadWWX</Data>
+        </Slider>
+        <Slider name="HandsClawsLong" invert="false" small="0" big="0">
+            <Data name="Collision HandsHandsClawsLong" target="Collision Hands" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision HandsHandsClawsLong</Data>
+            <Data name="Female LightHandsClawsLong" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightHandsClawsLong</Data>
+        </Slider>
+        <Slider name="Innieoutie" invert="false" small="0" big="0">
+            <Data name="Female InsidesInnieoutie" target="Female Insides" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female InsidesInnieoutie</Data>
+            <Data name="Female LightInnieoutie" target="Female Light" local="true">Werewolf Female - 4 Breasts Softbody.osd\Female LightInnieoutie</Data>
+        </Slider>
+        <Slider name="Remove Upper Pair" invert="false" small="0" big="0" zap="true" zaptoggles="ZapUpperCol;">
+            <Data name="Breasts UpperRemove Upper Pair" target="Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Breasts UpperRemove Upper Pair</Data>
+        </Slider>
+        <Slider name="ZapUpperCol" invert="false" small="0" big="0" hidden="true" zap="true" zaptoggles="RemoveUpperPair;">
+            <Data name="Collision Breasts UpperZapUpperCol" target="Collision Breasts Upper" local="true">Werewolf Female - 4 Breasts Softbody.osd\Collision Breasts UpperZapUpperCol</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

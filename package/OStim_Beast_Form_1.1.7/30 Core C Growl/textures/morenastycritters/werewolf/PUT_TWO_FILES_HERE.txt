@@ -1,0 +1,11 @@
+PUT_TWO_FILES_HERE
+OStim Beast Form 1.1.7 - That Guy (Coronerra)
+
+Not included: these are Frosferes' TWO - Total Werewolf Overhaul 4.1 files, which I didn't change.
+Get TWO 4.1 (download page): https://www.loverslab.com/files/file/15605-two-total-werewolf-overhaul/
+Copy these files from TWO's "Core" folder into THIS folder (same names). You don't need TWO's plugin (Werewolves.esp).
+
+This folder (textures\morenastycritters\werewolf\): the werewolf cock and balls textures
+  werewolfpenis_red.dds, werewolfpenis_n.dds, werewolfpenis_sk.dds,
+  werewolfballs.dds, werewolfballs_n.dds, werewolfballs_sk.dds
+(The folder name is the one TWO's own cock mesh uses.) Without them the aroused cock shows purple.

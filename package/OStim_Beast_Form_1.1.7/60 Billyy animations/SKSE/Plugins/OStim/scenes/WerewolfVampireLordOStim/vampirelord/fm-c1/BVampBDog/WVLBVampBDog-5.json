@@ -1,0 +1,58 @@
+{
+	"name": "Billyy (Vampire Lord) Doggy 5",
+	"modpack": "OBeastFormBillyy",
+	"length": 8.333333,
+	"speeds": [
+		{
+			"animation": "WVL_BVampBDog_S5"
+		}
+	],
+	"actors": [
+		{
+			"type": "VampireLord",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"climaxing"
+			]
+		},
+		{
+			"intendedSex": "female",
+			"tags": [
+				"allfours",
+				"facingaway",
+				"climaxing"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions": [
+		{
+			"type": "vaginalsex",
+			"actor": 0,
+			"target": 1,
+			"performer": 0
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"vampirelord",
+		"cf",
+		"rough",
+		"doggy",
+		"doggystyle",
+		"dirty",
+		"creampie",
+		"vaginal",
+		"movingdick",
+		"abc",
+		"lustful",
+		"packvampirelord",
+		"transition"
+	],
+	"noRandomSelection": true,
+	"destination": "WVLBVampBDog-4"
+}

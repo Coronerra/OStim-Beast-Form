@@ -1,0 +1,72 @@
+{
+	"name": "Billyy (Werewolf) Boobjob Kneeling (male partner) 5",
+	"modpack": "OBeastFormBillyy",
+	"length": 6,
+	"navigations": [
+		{
+			"destination": "WVLBWWBBoobjobKnM-6",
+			"description": "Next(climax)",
+			"icon": "OStim/symbols/climax"
+		},
+		{
+			"destination": "WVLWWMWerewolfHubMMC1",
+			"description": "Return",
+			"icon": "OStim/symbols/return"
+		}
+	],
+	"speeds": [
+		{
+			"animation": "WVL_BWWBBoobjobKn_S5"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"autoTransitions": {
+				"climax": "WVLBWWBBoobjobKnM-6"
+			}
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"kneeling"
+			],
+			"feetOnGround": false,
+			"autoTransitions": {
+				"climax": "WVLBWWBBoobjobKnM-6"
+			}
+		}
+	],
+	"actions": [
+		{
+			"type": "handjob",
+			"actor": 1,
+			"target": 0,
+			"performer": 1
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"dirty",
+		"kneeling",
+		"cuminmouth",
+		"facial",
+		"chestcum",
+		"facecum",
+		"earlyclimax",
+		"movingdick",
+		"abc",
+		"oral",
+		"anal",
+		"gay",
+		"mm",
+		"malepartner",
+		"packwerewolfmalepartner"
+	]
+}

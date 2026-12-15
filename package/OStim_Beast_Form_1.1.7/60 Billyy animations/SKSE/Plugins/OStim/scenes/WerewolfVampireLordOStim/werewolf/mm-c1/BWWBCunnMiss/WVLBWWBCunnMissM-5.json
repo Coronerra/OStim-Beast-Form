@@ -1,0 +1,58 @@
+{
+	"name": "Billyy (Werewolf) Cunnilingus Missionary (male partner) 5",
+	"modpack": "OBeastFormBillyy",
+	"length": 8.333333,
+	"speeds": [
+		{
+			"animation": "WVL_BWWBCunnMiss_S5"
+		}
+	],
+	"actors": [
+		{
+			"type": "Werewolf",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"climaxing"
+			]
+		},
+		{
+			"intendedSex": "male",
+			"tags": [
+				"lyingback",
+				"climaxing"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions": [
+		{
+			"type": "handjob",
+			"actor": 1,
+			"target": 0,
+			"performer": 1
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"werewolf",
+		"dirty",
+		"loving",
+		"laying",
+		"missiongary",
+		"movingdick",
+		"abc",
+		"romantic",
+		"anal",
+		"gay",
+		"mm",
+		"malepartner",
+		"packwerewolfmalepartner",
+		"transition"
+	],
+	"noRandomSelection": true,
+	"destination": "WVLBWWBCunnMissM-4"
+}

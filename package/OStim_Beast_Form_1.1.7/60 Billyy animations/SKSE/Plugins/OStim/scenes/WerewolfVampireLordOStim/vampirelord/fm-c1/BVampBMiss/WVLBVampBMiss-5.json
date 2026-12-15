@@ -1,0 +1,57 @@
+{
+	"name": "Billyy (Vampire Lord) Missionary 5",
+	"modpack": "OBeastFormBillyy",
+	"length": 8.333333,
+	"speeds": [
+		{
+			"animation": "WVL_BVampBMiss_S5"
+		}
+	],
+	"actors": [
+		{
+			"type": "VampireLord",
+			"intendedSex": "male",
+			"requirements": [
+				"penis"
+			],
+			"tags": [
+				"climaxing"
+			]
+		},
+		{
+			"intendedSex": "female",
+			"tags": [
+				"lyingback",
+				"spreadlegs",
+				"climaxing"
+			],
+			"feetOnGround": false
+		}
+	],
+	"actions": [
+		{
+			"type": "vaginalsex",
+			"actor": 0,
+			"target": 1,
+			"performer": 0
+		}
+	],
+	"tags": [
+		"billyy",
+		"creature",
+		"vampirelord",
+		"cf",
+		"missionary",
+		"laying",
+		"blowjob",
+		"dirty",
+		"creampie",
+		"vaginal",
+		"movingdick",
+		"abc",
+		"packvampirelord",
+		"transition"
+	],
+	"noRandomSelection": true,
+	"destination": "WVLBVampBMiss-4"
+}
