@@ -1,3 +1,37 @@
+OStim Beast Form 1.1.8
+Same plugin names and records as 1.1.7 (the Growl plugins change one
+record, below). No clean save needed.
+- Growl: Beast Form no longer overrides Growl's werewolf race settings.
+  The werewolf race in the Growl plugins (OStim_Beast_Form_Merged.esp,
+  OStim_Beast_Form_Merged_TWO_Patch.esp and the two Her Werewolf patches
+  for Growl) is now Growl's own record, with Growl's female voice, equip
+  slots (VNAM), body slot (BOD2), head and hair slots, turning speed
+  (0.25), lip sync phonemes, attack list, and flags (werewolves cannot
+  pick up items or dual wield). Only the changes Beast Form needs are
+  kept: the werewolf head parts with the FaceGen head flag, JS Emissive
+  Eyes' werewolf eye spell, the T.W.O skin with the sheath (T.W.O patch)
+  and Her Werewolf's female skeleton (Her Werewolf patches).
+- The werewolf tongue moves. The visible tongue is part of the werewolf
+  teeth mesh (werewolfteeth.nif) and was skinned to the jaw only, so the
+  tongue bones that Billyy's animations move (WWTongue Base to WWTongue 5)
+  had nothing visible on them. Its 99 tongue vertices are now weighted
+  along that chain, blending between neighbouring bones; the 18 where the
+  tongue meets the mouth floor stay half on the jaw so the join bends
+  instead of tearing. The teeth, gums and every other vertex keep their
+  weights. Vertex count, order, UVs and triangles are unchanged, so the
+  lip sync morphs (werewolfteeth.tri) still fit. The tongue bones are added
+  to the mesh with the skeleton's own bind pose. Installed with the
+  Riotguard body pack.
+- The tongue's physics collision ("Collision Tongue" in the werewolf
+  bodies, already on the tongue bones) is reshaped to the visible tongue:
+  it reached about 9 units further back into the throat. Same vertices,
+  bones and weights; only the positions changed, so softbody is pushed
+  where the tongue is seen. In every werewolf body and its BodySlide
+  project.
+- Vampire Lords: no change (their skeleton has no tongue bones).
+- An NPC who dies in beast form and is changed back keeps the clothes
+  going back on, but no weapon or spell is put back in a dead hand.
+
 OStim Beast Form 1.1.7
 Same plugin names and records as 1.1.6. No clean save needed.
 - Fix (Her Werewolf): a woman who turned showed only a head. The patch kept

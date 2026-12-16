@@ -1,4 +1,4 @@
-OStim Beast Form 1.1.7 (Skyrim SE / AE)
+OStim Beast Form 1.1.8 (Skyrim SE / AE)
 by That Guy (Coronerra)
 Technical readme and source: https://github.com/Coronerra/OStim-Beast-Form
 For adults only (18+).
@@ -6,6 +6,17 @@ For adults only (18+).
 OStim scenes for werewolves, werebears and Vampire Lords. Standalone: it
 needs no creature framework and adds no other creatures, so your
 animation limits are spent on beast form only.
+
+New in 1.1.8 (details in CHANGELOG.txt):
+- The werewolf's tongue now moves: the tongue in the werewolf teeth mesh
+  follows the tongue bones that Billyy's animations (and other packs)
+  animate, so it can stick out, hang and curl. Part of the Riotguard body
+  pack option; lip sync and Monster Lipsync faces are unchanged.
+- Growl: Beast Form no longer overrides Growl's werewolf race settings
+  (female voice, equip and body slots, turning speed, lip sync phonemes,
+  attacks, no item pickup or dual wield); only the changes Beast Form
+  needs are kept (werewolf head parts, JS Emissive Eyes' eye spell, the
+  T.W.O sheath skin, Her Werewolf's female skeleton).
 
 New in 1.1.7 (details in CHANGELOG.txt):
 - Her Werewolf: women who turn now get her body (the patch's female weight
@@ -301,12 +312,31 @@ WHAT YOU GET
   measurements (beast_anatomy_werebear.toml) apply only to the vanilla
   Dragonborn werebear race (Dragonborn.esm 01E17B). This is expected
   and not a bug.
+- New in 1.1.8:
+  * The tongue in werewolfteeth.nif (the visible werewolf tongue) now
+    follows the WWTongue Base to WWTongue 5 bones instead of only the jaw.
+    Its edges stay half on the jaw, so it bends where it meets the mouth
+    floor. Only skin weights changed: the vertices, their order and the UVs
+    are the same, so werewolfteeth.tri (lip sync) still fits. Installed
+    with the Riotguard body pack; Beast Form must win over Monster Lipsync
+    and other mods that ship werewolfteeth.nif. The tongue's physics
+    collision in the bodies now matches the visible tongue, so it pushes
+    softbody where you see it. Vampire Lords have no tongue bones yet.
+  * Growl plugins (OStim_Beast_Form_Merged.esp, its T.W.O patch and the
+    Her Werewolf patches for Growl): the werewolf race (Skyrim.esm
+    0CDD84) is rebuilt from Growl's own record, so Growl's values win:
+    female voice, VNAM equip slots, BOD2 body slot, head/hair slots,
+    turning speed 0.25, phonemes, attacks in Growl's order, and no
+    CanPickupItems / CanDualWield. Beast Form keeps only the FaceGen head
+    flag and head parts, JS Emissive Eyes' eye spell, the T.W.O sheath
+    skin (WNAM) and Her Werewolf's female skeleton.
 - New in 1.1.7:
   * Her Werewolf fixes: the female weight slider is off in the patch (Her
     Werewolf ships only femalebodywerewolf_1.nif), and Beast Form's own
     werewolf head is hidden on her (her head is part of her body).
   * Changing NPCs: clothes and armor come off before they change and go
-    back on after; the werewolf body is put on as an item if it is missing.
+    back on after, and the weapons, staves and spells they had in hand go
+    back in hand; the werewolf body is put on as an item if it is missing.
   * Beast Blood: "Essential NPCs can catch it" (MCM, off by default);
     "Forget all" also removes the werewolf or vampire faction Beast Form
     added, so a forgotten NPC can catch it again.
@@ -551,12 +581,15 @@ game shows a one-time reminder after installing or updating.
 =====================================================================
 UPDATING
 =====================================================================
-From 1.1.6: install 1.1.7 over it. NO CLEAN SAVE NEEDED: same plugin
+From 1.1.7: install 1.1.8 over it. NO CLEAN SAVE NEEDED: same plugin
+names and records; the Growl plugins' werewolf race record, the werewolf
+meshes (werewolfteeth.nif, the tongue collision), scripts and text files.
+From 1.1.6: install 1.1.8 over it. NO CLEAN SAVE NEEDED: same plugin
 names and records; only the Her Werewolf patch, scripts and text changed.
-From 1.1.5: install 1.1.7 over it. NO CLEAN SAVE NEEDED: no plugin
+From 1.1.5: install 1.1.8 over it. NO CLEAN SAVE NEEDED: no plugin
 changed; only scripts and text files (scene descriptions, SkyrimNet
 prompts) were updated.
-From 1.1.4: install 1.1.7 over it. NO CLEAN SAVE NEEDED: same plugin
+From 1.1.4: install 1.1.8 over it. NO CLEAN SAVE NEEDED: same plugin
 names, every existing record and FormID unchanged, two new records (the
 Call the Blood power and its effect) added at free FormIDs, and the new
 settings start at their defaults on the next load. The MCM rebuilds its
@@ -572,16 +605,16 @@ powers), then save, exit, remove the mod and run Pandora.
 From 1.1.3: the same; 1.1.4's Beast Pairing power records come in too.
 If you used the separate Endless Beast Form test mod, disable it: the
 Endless beast form toggle replaces it.
-From 1.1.2, 1.1.1 or 1.1.0: install 1.1.7 over it (same plugin names and
+From 1.1.2, 1.1.1 or 1.1.0: install 1.1.8 over it (same plugin names and
 FormIDs; saves keep working; settings are kept). The Growl core plugin
 has one change: the werebear aroused armor addon also lists the Werewolf
 race (see CHANGELOG.txt).
-From 1.0.5: install 1.1.7 over it (your 1.0.5 settings are kept and the
+From 1.0.5: install 1.1.8 over it (your 1.0.5 settings are kept and the
 new options start at their defaults). Going back to 1.0.5 is not
 supported: keep a 1.0.5 save.
-From 1.0.4 or older: remove the old version first, then install 1.1.7.
+From 1.0.4 or older: remove the old version first, then install 1.1.8.
 
-Installing over an older version in MO2: install 1.1.7 and pick REPLACE
+Installing over an older version in MO2: install 1.1.8 and pick REPLACE
 (not Merge) when MO2 asks, so files of options that are gone (1.1.4's
 Beast couples and O'Deadly Beasts, ODeadlyBeasts.esp too) are removed.
 Enable the same Beast Form plugin as before. With the Riotguard

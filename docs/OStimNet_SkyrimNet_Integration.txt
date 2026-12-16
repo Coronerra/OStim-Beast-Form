@@ -1,4 +1,4 @@
-OStim Beast Form 1.1.7 - SkyrimNet / OStimNet notes
+OStim Beast Form 1.1.8 - SkyrimNet / OStimNet notes
 ===================================================
 
 How OStimNet picks scenes (OStimNet + OStim Standalone)

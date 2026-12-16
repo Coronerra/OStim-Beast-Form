@@ -2,8 +2,8 @@
 <fomod>
 	<Name>OStim Beast Form</Name>
 	<Author>That Guy (Coronerra), with Riotguards (Riotguard Werebeasts)</Author>
-	<Version>1.1.7</Version>
-	<Description>OStim Beast Form 1.1.7 by That Guy (Coronerra). Have OStim scenes as a werewolf, werebear or Vampire Lord: start them with a key, keep your beast form from running out mid-scene, pass on lycanthropy or vampirism, and more, all set in the MCM. Standalone: no creature framework needed and no other creatures added. Works with vanilla, Growl and TWO (Total Werewolf Overhaul). Optional pages: Billyy werewolf and Vampire Lord animations, and the Riotguard Werebeasts body pack by Riotguards. Source: https://github.com/Coronerra/OStim-Beast-Form</Description>
+	<Version>1.1.8</Version>
+	<Description>OStim Beast Form 1.1.8 by That Guy (Coronerra). Have OStim scenes as a werewolf, werebear or Vampire Lord: start them with a key, keep your beast form from running out mid-scene, pass on lycanthropy or vampirism, and more, all set in the MCM. Standalone: no creature framework needed and no other creatures added. Works with vanilla, Growl and TWO (Total Werewolf Overhaul). Optional pages: Billyy werewolf and Vampire Lord animations, and the Riotguard Werebeasts body pack by Riotguards. Source: https://github.com/Coronerra/OStim-Beast-Form</Description>
 	<Website>https://github.com/Coronerra/OStim-Beast-Form</Website>
 	<Groups><element>Animation</element></Groups>
 </fomod>

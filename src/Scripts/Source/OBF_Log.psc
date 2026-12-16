@@ -7,7 +7,7 @@ The file restarts after 10 game loads (counter in StorageUtilData/OStimBeastForm
 game load writes at most 2000 lines.}
 
 string Function Version() global
-	return "1.1.7"
+	return "1.1.8"
 EndFunction
 
 string Function LogPath() global

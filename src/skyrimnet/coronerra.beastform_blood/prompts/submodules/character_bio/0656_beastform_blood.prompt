@@ -1,6 +1,6 @@
 {% if render_mode == "full" or render_mode == "thoughts" or render_mode == "transform" %}
 {#
-  OStim Beast Form 1.1.7 (Beast Blood): beast blood this NPC caught. Values written by OBF_Blood with StorageUtil:
+  OStim Beast Form 1.1.8 (Beast Blood): beast blood this NPC caught. Values written by OBF_Blood with StorageUtil:
     OBF_BeastBlood      int  1 werewolf, 2 vampire, 3 werebear
     OBF_BeastBloodName  string  who gave it to them
     OBF_BeastNow        int  1 = in beast form right now (changed by Beast Form)

@@ -1,16 +1,17 @@
-OStim Beast Form 1.1.7 - source
+OStim Beast Form 1.1.8 - source
 ===============================
 By That Guy (Coronerra). This is the source for the mod's scripts, its
 small patch plugins, its animation skeletons and its installer. The mod
 itself (plugins, meshes, scenes, compiled scripts) is the separate
-OStim_Beast_Form_1.1.7.zip. Beast Form ships no .dll.
+OStim_Beast_Form_1.1.8.zip. Beast Form ships no .dll.
 
 CONTENTS
   Scripts\Source\                  every Papyrus script (.psc) in the mod
   Scripts\Source\OCum variants\    the two optional OCum script variants
   fomod\                           the installer (ModuleConfig.xml, info.xml)
   tools\                           Python 3 tools used to build the patches
-                                   and skeletons (standard library only)
+                                   and skeletons (standard library only,
+                                   except rig_teeth_tongue.py: numpy)
 
 COMPILING THE SCRIPTS
 Compile with Bethesda's Papyrus compiler (Creation Kit) or Caprica, flags
@@ -34,10 +35,29 @@ PATCH PLUGINS (tools\*.py; first argument is the tools folder)
                       Dragonborn werebear race (01E17B) to the werewolf
                       cock addon 000833 in the Growl plugins
   add_master.py       appends a master to a plugin with no own records
+  growl_race_forward.py
+                      rebuilds Beast Form's werewolf race (Skyrim.esm
+                      0CDD84) in the Growl plugins from Growl's own record
+                      (1.1.8), keeping only the head parts and FaceGen head
+                      flag, JS Emissive Eyes' eye spell, the skin (WNAM)
+                      and the skeletons (ANAM). Run once per plugin:
+                      growl_race_forward.py "Growl - Werebeasts of
+                      Skyrim.esp" in.esp out.esp  (Merged, its T.W.O patch,
+                      then the two Her Werewolf patches for Growl)
   arma_female_slider_off.py
                       turns the female weight slider off on the werewolf
                       body in OStim Beast Form - Her Werewolf.esp (1.1.7;
                       Her Werewolf ships only femalebodywerewolf_1.nif)
+  rig_teeth_tongue.py moves the tongue in werewolfteeth.nif from the jaw
+                      onto the WWTongue chain (1.1.8). Run it on T.W.O's
+                      werewolfteeth.nif with the Riotguard skeleton.nif:
+                      rig_teeth_tongue.py tools skeleton.nif in.nif out.nif
+  fit_collision_tongue.py
+                      reshapes each body's Collision Tongue (SMP) onto
+                      that visible tongue (1.1.8): fit_collision_tongue.py
+                      tools skeleton.nif werewolfteeth.nif in.nif out.nif
+  nifio.py, headskin.py, xf.py
+                      the small NIF reader/writer it uses
   esp_dump.py         plugin reader the others use
   check_scenes.py     checks that every OStim scene link and animation
                       event resolves

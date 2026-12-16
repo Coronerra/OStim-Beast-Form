@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-<moduleName>OStim Beast Form 1.1.7 (all-in-one, with Riotguard Werebeasts)</moduleName>
+<moduleName>OStim Beast Form 1.1.8 (all-in-one, with Riotguard Werebeasts)</moduleName>
 <requiredInstallFiles><folder source="00 Common" destination="" priority="0"/></requiredInstallFiles>
 <installSteps order="Explicit"><installStep name="Which werewolf setup do you use?"><optionalFileGroups order="Explicit"><group name="Pick the ONE setup you use" type="SelectExactlyOne"><plugins order="Explicit"><plugin name="Vanilla / FSMP (no TWO, no Growl)"><description>Pick this if you use neither TWO nor Growl.
 

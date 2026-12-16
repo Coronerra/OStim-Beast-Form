@@ -489,8 +489,11 @@ bool Function ChangeBack(Actor a) global
 	if own && KindNum(a) > 0
 		a.SetRace(own)
 		a.QueueNiNodeUpdate()
-		a.EvaluatePackage()
+		if !a.IsDead()
+			a.EvaluatePackage()
+		endif
 	endif
+	bool alive = !a.IsDead()   ; a body changed back keeps its clothes for looting; weapons and spells only go back in a living hand
 	int n = StorageUtil.FormListCount(a, "OBF_OwnWorn")
 	int i = 0
 	while i < n
@@ -503,20 +506,20 @@ bool Function ChangeBack(Actor a) global
 	StorageUtil.FormListClear(a, "OBF_OwnWorn")
 	Weapon w1 = StorageUtil.GetFormValue(a, "OBF_OwnWeaponR") as Weapon
 	Weapon w2 = StorageUtil.GetFormValue(a, "OBF_OwnWeaponL") as Weapon
-	if w1 && a.GetItemCount(w1) > 0
+	if alive && w1 && a.GetItemCount(w1) > 0
 		a.EquipItemEx(w1, 1, false, true)
 	endif
-	if w2 && a.GetItemCount(w2) > 0
+	if alive && w2 && a.GetItemCount(w2) > 0
 		a.EquipItemEx(w2, 2, false, true)
 	endif
 	StorageUtil.UnsetFormValue(a, "OBF_OwnWeaponR")
 	StorageUtil.UnsetFormValue(a, "OBF_OwnWeaponL")
 	Spell s0 = StorageUtil.GetFormValue(a, "OBF_OwnSpellL") as Spell
 	Spell s1 = StorageUtil.GetFormValue(a, "OBF_OwnSpellR") as Spell
-	if s0 && a.HasSpell(s0)
+	if alive && s0 && a.HasSpell(s0)
 		a.EquipSpell(s0, 0)
 	endif
-	if s1 && a.HasSpell(s1)
+	if alive && s1 && a.HasSpell(s1)
 		a.EquipSpell(s1, 1)
 	endif
 	StorageUtil.UnsetFormValue(a, "OBF_OwnSpellL")

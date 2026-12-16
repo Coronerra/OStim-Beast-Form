@@ -3,7 +3,7 @@
     "type": "bundle",
     "title": "OStim Beast Form: Beast Blood",
     "tagline": "NPCs who caught beast blood know what they are and can change into their beast form and back.",
-    "description": "Used by OStim Beast Form 1.1.7 (MCM > Beast Blood). A character bio section tells an NPC who caught lycanthropy or vampirism what they are now and who gave it to them. Actions TransformToBeast and TransformBack: they change into a werewolf, werebear or Vampire Lord and back, when asked or when it truly fits, and stay changed until they change back. Needs PapyrusUtil (already required by the mod).",
+    "description": "Used by OStim Beast Form 1.1.8 (MCM > Beast Blood). A character bio section tells an NPC who caught lycanthropy or vampirism what they are now and who gave it to them. Actions TransformToBeast and TransformBack: they change into a werewolf, werebear or Vampire Lord and back, when asked or when it truly fits, and stay changed until they change back. Needs PapyrusUtil (already required by the mod).",
     "author": "That Guy (Coronerra)",
     "tags": [
         "werewolf",
